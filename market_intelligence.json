@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-28 12:36",
+  "generated_at": "2026-11-29 11:34",
   "mode": "每日自動蒐集公開標題＋來源連結（不使用付費 AI）",
   "warning": "",
   "highlights": [
@@ -60,6 +60,19 @@
     }
   ],
   "items": [
+    {
+      "title": "European steel distribution faces restructuring amid tighter import restrictions",
+      "date": "2026-11-28",
+      "source": "EUROMETAL",
+      "url": "https://eurometal.net/european-steel-distribution-faces-restructuring-amid-tighter-import-restrictions/?utm_source=rss&utm_medium=rss&utm_campaign=european-steel-distribution-faces-restructuring-amid-tighter-import-restrictions",
+      "regions": [
+        "UK",
+        "EU"
+      ],
+      "category": "價格／供需",
+      "summary": "來源新聞標題：European steel distribution faces restructuring amid tighter import restrictions",
+      "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
+    },
     {
       "title": "EU Steel Distribution: Price expectations strengthen as distributors remain cautious about demand recovery",
       "date": "2026-11-28",
@@ -416,19 +429,6 @@
       "category": "價格／供需",
       "summary": "來源新聞標題：German Steel Summit sees demands for government support",
       "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
-    },
-    {
-      "title": "EU industrial emissions fall as Commission outlines proposed CBAM extension to 180 downstream steel and aluminium products",
-      "date": "2026-11-18",
-      "source": "EUROMETAL",
-      "url": "https://eurometal.net/eu-industrial-emissions-fall-as-commission-outlines-proposed-cbam-extension-to-180-downstream-steel-and-aluminium-products/?utm_source=rss&utm_medium=rss&utm_campaign=eu-industrial-emissions-fall-as-commission-outlines-proposed-cbam-extension-to-180-downstream-steel-and-aluminium-products",
-      "regions": [
-        "UK",
-        "EU"
-      ],
-      "category": "政經政策",
-      "summary": "來源新聞標題：EU industrial emissions fall as Commission outlines proposed CBAM extension to 180 downstream steel and aluminium products",
-      "implication": "核對最新政策適用範圍與進口成本；以主管機關公告為準。"
     }
   ]
 }
