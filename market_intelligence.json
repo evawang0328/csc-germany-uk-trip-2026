@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29 11:34",
+  "generated_at": "2026-12-01 19:35",
   "mode": "每日自動蒐集公開標題＋來源連結（不使用付費 AI）",
   "warning": "",
   "highlights": [
@@ -60,6 +60,91 @@
     }
   ],
   "items": [
+    {
+      "title": "ISMM Group acquires 70% stake in Czech metals distributor CS STEEL Holding",
+      "date": "2026-12-01",
+      "source": "EUROMETAL",
+      "url": "https://eurometal.net/ismm-group-acquires-70-stake-in-czech-metals-distributor-cs-steel-holding/?utm_source=rss&utm_medium=rss&utm_campaign=ismm-group-acquires-70-stake-in-czech-metals-distributor-cs-steel-holding",
+      "regions": [
+        "EU"
+      ],
+      "category": "價格／供需",
+      "summary": "來源新聞標題：ISMM Group acquires 70% stake in Czech metals distributor CS STEEL Holding",
+      "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
+    },
+    {
+      "title": "British Steel acquires Liberty Merchant Bar assets",
+      "date": "2026-12-01",
+      "source": "EUROMETAL",
+      "url": "https://eurometal.net/british-steel-acquires-liberty-merchant-bar-assets/?utm_source=rss&utm_medium=rss&utm_campaign=british-steel-acquires-liberty-merchant-bar-assets",
+      "regions": [
+        "UK",
+        "EU"
+      ],
+      "category": "價格／供需",
+      "summary": "來源新聞標題：British Steel acquires Liberty Merchant Bar assets",
+      "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
+    },
+    {
+      "title": "Euro-Mit Staal installs slitter for electrical steel",
+      "date": "2026-12-01",
+      "source": "EUROMETAL",
+      "url": "https://eurometal.net/euro-mit-staal-installs-slitter-for-electrical-steel/?utm_source=rss&utm_medium=rss&utm_campaign=euro-mit-staal-installs-slitter-for-electrical-steel",
+      "regions": [
+        "EU"
+      ],
+      "category": "價格／供需",
+      "summary": "來源新聞標題：Euro-Mit Staal installs slitter for electrical steel",
+      "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
+    },
+    {
+      "title": "UK Trade Tariff – Find commodity codes - GOV.UK",
+      "date": "2026-12-01",
+      "source": "GOV.UK",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5hX0dwci1zb1YxNE5BVElXQjRrcXlfX3did09IX3hqX2U3NlMyNWx2aXhrd01vTy01cFA5dzVsOFVxdlRtS1pwTjVTOWF1YUhJLU1zLVRORUFXbkZBZDRaTVl1TG8?oc=5",
+      "regions": [
+        "UK"
+      ],
+      "category": "政經政策",
+      "summary": "來源新聞標題：UK Trade Tariff – Find commodity codes - GOV.UK",
+      "implication": "核對最新政策適用範圍與進口成本；以主管機關公告為準。"
+    },
+    {
+      "title": "Italian steel plate prices rise as trading activity picks up; Northern Europe stable",
+      "date": "2026-11-30",
+      "source": "EUROMETAL",
+      "url": "https://eurometal.net/italian-steel-plate-prices-rise-as-trading-activity-picks-up-northern-europe-stable/?utm_source=rss&utm_medium=rss&utm_campaign=italian-steel-plate-prices-rise-as-trading-activity-picks-up-northern-europe-stable",
+      "regions": [
+        "EU"
+      ],
+      "category": "價格／供需",
+      "summary": "來源新聞標題：Italian steel plate prices rise as trading activity picks up; Northern Europe stable",
+      "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
+    },
+    {
+      "title": "European coil and green steel round-up: EU coil prices move higher amid restocking trend",
+      "date": "2026-11-30",
+      "source": "EUROMETAL",
+      "url": "https://eurometal.net/european-coil-and-green-steel-round-up-eu-coil-prices-move-higher-amid-restocking-trend/?utm_source=rss&utm_medium=rss&utm_campaign=european-coil-and-green-steel-round-up-eu-coil-prices-move-higher-amid-restocking-trend",
+      "regions": [
+        "EU"
+      ],
+      "category": "價格／供需",
+      "summary": "來源新聞標題：European coil and green steel round-up: EU coil prices move higher amid restocking trend",
+      "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
+    },
+    {
+      "title": "European heavy plate round-up: EU heavy plate prices increase as demand improves",
+      "date": "2026-11-30",
+      "source": "EUROMETAL",
+      "url": "https://eurometal.net/european-heavy-plate-round-up-eu-heavy-plate-prices-increase-as-demand-improves/?utm_source=rss&utm_medium=rss&utm_campaign=european-heavy-plate-round-up-eu-heavy-plate-prices-increase-as-demand-improves",
+      "regions": [
+        "EU"
+      ],
+      "category": "價格／供需",
+      "summary": "來源新聞標題：European heavy plate round-up: EU heavy plate prices increase as demand improves",
+      "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
+    },
     {
       "title": "European steel distribution faces restructuring amid tighter import restrictions",
       "date": "2026-11-28",
@@ -342,92 +427,6 @@
       ],
       "category": "價格／供需",
       "summary": "來源新聞標題：UK to make declaration of melt and pour country mandatory for steel imports",
-      "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
-    },
-    {
-      "title": "Eugen Carauleanu: Southeast Europe is becoming a value creation platform in steel",
-      "date": "2026-11-20",
-      "source": "EUROMETAL",
-      "url": "https://eurometal.net/eugen-carauleanu-southeast-europe-is-becoming-a-value-creation-platform-in-steel/?utm_source=rss&utm_medium=rss&utm_campaign=eugen-carauleanu-southeast-europe-is-becoming-a-value-creation-platform-in-steel",
-      "regions": [
-        "EU"
-      ],
-      "category": "價格／供需",
-      "summary": "來源新聞標題：Eugen Carauleanu: Southeast Europe is becoming a value creation platform in steel",
-      "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
-    },
-    {
-      "title": "[sts_inpr_m] Production in industry - monthly data - European Commission",
-      "date": "2026-11-19",
-      "source": "Eurostat",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOX3BfN29jQ3hGajM0bkNwY3p2Y19zdEFhdEMzU3dFQ0t3YnQ4MUNUZFg0SmxhSDMxMkQtWHVJbDV5Y2NaZDk2THZ5V3VCekJweUx4WkJqaHZPaXNRZEZvRTZBc2o0alJBclE2aHowY3lSelp0czRKTEtTdEM0NzExTWZGX3VLckRNbFlsbEVycHc4U3ItMVYtd2ZyRQ?oc=5",
-      "regions": [
-        "EU"
-      ],
-      "category": "政經政策",
-      "summary": "來源新聞標題：[sts_inpr_m] Production in industry - monthly data - European Commission",
-      "implication": "核對最新政策適用範圍與進口成本；以主管機關公告為準。"
-    },
-    {
-      "title": "Local HRC prices rise in Northern Europe on higher costs, edge down in Italy on slow acceptance",
-      "date": "2026-11-19",
-      "source": "EUROMETAL",
-      "url": "https://eurometal.net/local-hrc-prices-rise-in-northern-europe-on-higher-costs-edge-down-in-italy-on-slow-acceptance/?utm_source=rss&utm_medium=rss&utm_campaign=local-hrc-prices-rise-in-northern-europe-on-higher-costs-edge-down-in-italy-on-slow-acceptance",
-      "regions": [
-        "EU"
-      ],
-      "category": "價格／供需",
-      "summary": "來源新聞標題：Local HRC prices rise in Northern Europe on higher costs, edge down in Italy on slow acceptance",
-      "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
-    },
-    {
-      "title": "ResponsibleSteel, CISA, LESS develop low-emission steel calculation tools, China pilots due in 2027: COP31",
-      "date": "2026-11-19",
-      "source": "EUROMETAL",
-      "url": "https://eurometal.net/responsiblesteel-cisa-less-develop-low-emission-steel-calculation-tools-china-pilots-due-in-2027-cop31/?utm_source=rss&utm_medium=rss&utm_campaign=responsiblesteel-cisa-less-develop-low-emission-steel-calculation-tools-china-pilots-due-in-2027-cop31",
-      "regions": [
-        "EU"
-      ],
-      "category": "價格／供需",
-      "summary": "來源新聞標題：ResponsibleSteel, CISA, LESS develop low-emission steel calculation tools, China pilots due in 2027: COP31",
-      "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
-    },
-    {
-      "title": "EU steel import quotas under FTA-CSQ and FTA-Others exhausted for several products",
-      "date": "2026-11-19",
-      "source": "EUROMETAL",
-      "url": "https://eurometal.net/eu-steel-import-quotas-under-fta-csq-and-fta-others-exhausted-for-several-products/?utm_source=rss&utm_medium=rss&utm_campaign=eu-steel-import-quotas-under-fta-csq-and-fta-others-exhausted-for-several-products",
-      "regions": [
-        "EU"
-      ],
-      "category": "政經政策",
-      "summary": "來源新聞標題：EU steel import quotas under FTA-CSQ and FTA-Others exhausted for several products",
-      "implication": "核對最新政策適用範圍與進口成本；以主管機關公告為準。"
-    },
-    {
-      "title": "UK to mandate steel melt-and-pour reporting in 2027",
-      "date": "2026-11-19",
-      "source": "EUROMETAL",
-      "url": "https://eurometal.net/uk-to-mandate-steel-melt-and-pour-reporting-in-2027/?utm_source=rss&utm_medium=rss&utm_campaign=uk-to-mandate-steel-melt-and-pour-reporting-in-2027",
-      "regions": [
-        "UK",
-        "EU"
-      ],
-      "category": "價格／供需",
-      "summary": "來源新聞標題：UK to mandate steel melt-and-pour reporting in 2027",
-      "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
-    },
-    {
-      "title": "German Steel Summit sees demands for government support",
-      "date": "2026-11-18",
-      "source": "EUROMETAL",
-      "url": "https://eurometal.net/german-steel-summit-sees-demands-for-government-support/?utm_source=rss&utm_medium=rss&utm_campaign=german-steel-summit-sees-demands-for-government-support",
-      "regions": [
-        "DE",
-        "EU"
-      ],
-      "category": "價格／供需",
-      "summary": "來源新聞標題：German Steel Summit sees demands for government support",
       "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
     }
   ]
