@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01 19:35",
+  "generated_at": "2026-12-03 02:02",
   "mode": "每日自動蒐集公開標題＋來源連結（不使用付費 AI）",
   "warning": "",
   "highlights": [
@@ -60,6 +60,56 @@
     }
   ],
   "items": [
+    {
+      "title": "European domestic HRC prices firm as restocking, import restrictions support mills’ pricing power",
+      "date": "2026-12-02",
+      "source": "EUROMETAL",
+      "url": "https://eurometal.net/european-domestic-hrc-prices-firm-as-restocking-import-restrictions-support-mills-pricing-power/?utm_source=rss&utm_medium=rss&utm_campaign=european-domestic-hrc-prices-firm-as-restocking-import-restrictions-support-mills-pricing-power",
+      "regions": [
+        "UK",
+        "EU"
+      ],
+      "category": "價格／供需",
+      "summary": "來源新聞標題：European domestic HRC prices firm as restocking, import restrictions support mills’ pricing power",
+      "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
+    },
+    {
+      "title": "UK Steel urges government to reverse early CBAM exemption for EU steel imports",
+      "date": "2026-12-02",
+      "source": "EUROMETAL",
+      "url": "https://eurometal.net/uk-steel-urges-government-to-reverse-early-cbam-exemption-for-eu-steel-imports/?utm_source=rss&utm_medium=rss&utm_campaign=uk-steel-urges-government-to-reverse-early-cbam-exemption-for-eu-steel-imports",
+      "regions": [
+        "UK",
+        "EU"
+      ],
+      "category": "政經政策",
+      "summary": "來源新聞標題：UK Steel urges government to reverse early CBAM exemption for EU steel imports",
+      "implication": "核對最新政策適用範圍與進口成本；以主管機關公告為準。"
+    },
+    {
+      "title": "Tight supply supports Italian hot-rolled coil prices; Arvedi’s downstream expansion draws attention",
+      "date": "2026-12-02",
+      "source": "EUROMETAL",
+      "url": "https://eurometal.net/tight-supply-supports-italian-hot-rolled-coil-prices-arvedis-downstream-expansion-draws-attention/?utm_source=rss&utm_medium=rss&utm_campaign=tight-supply-supports-italian-hot-rolled-coil-prices-arvedis-downstream-expansion-draws-attention",
+      "regions": [
+        "EU"
+      ],
+      "category": "價格／供需",
+      "summary": "來源新聞標題：Tight supply supports Italian hot-rolled coil prices; Arvedi’s downstream expansion draws attention",
+      "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
+    },
+    {
+      "title": "Polish long steel prices rise amid high production costs",
+      "date": "2026-12-02",
+      "source": "EUROMETAL",
+      "url": "https://eurometal.net/polish-long-steel-prices-rise-amid-high-production-costs/?utm_source=rss&utm_medium=rss&utm_campaign=polish-long-steel-prices-rise-amid-high-production-costs",
+      "regions": [
+        "EU"
+      ],
+      "category": "價格／供需",
+      "summary": "來源新聞標題：Polish long steel prices rise amid high production costs",
+      "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
+    },
     {
       "title": "ISMM Group acquires 70% stake in Czech metals distributor CS STEEL Holding",
       "date": "2026-12-01",
@@ -377,56 +427,6 @@
       ],
       "category": "價格／供需",
       "summary": "來源新聞標題：Italian rebar prices stable amid production cuts; Northern European prices rise",
-      "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
-    },
-    {
-      "title": "Romanian longs market faces price pressure amid limited demand, tight liquidity",
-      "date": "2026-11-20",
-      "source": "EUROMETAL",
-      "url": "https://eurometal.net/romanian-longs-market-faces-price-pressure-amid-limited-demand-tight-liquidity/?utm_source=rss&utm_medium=rss&utm_campaign=romanian-longs-market-faces-price-pressure-amid-limited-demand-tight-liquidity",
-      "regions": [
-        "EU"
-      ],
-      "category": "價格／供需",
-      "summary": "來源新聞標題：Romanian longs market faces price pressure amid limited demand, tight liquidity",
-      "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
-    },
-    {
-      "title": "Supply disruptions and model changeovers weigh on Czech car production",
-      "date": "2026-11-20",
-      "source": "EUROMETAL",
-      "url": "https://eurometal.net/supply-disruptions-and-model-changeovers-weigh-on-czech-car-production/?utm_source=rss&utm_medium=rss&utm_campaign=supply-disruptions-and-model-changeovers-weigh-on-czech-car-production",
-      "regions": [
-        "UK",
-        "EU"
-      ],
-      "category": "產能鋼廠",
-      "summary": "來源新聞標題：Supply disruptions and model changeovers weigh on Czech car production",
-      "implication": "關注復產、產能利用率、交期及產量變化。"
-    },
-    {
-      "title": "EUROMETAL attended the OECD Steel Committee’s 100th session in Paris",
-      "date": "2026-11-20",
-      "source": "EUROMETAL",
-      "url": "https://eurometal.net/eurometal-attended-the-oecd-steel-committees-100th-session-in-paris/?utm_source=rss&utm_medium=rss&utm_campaign=eurometal-attended-the-oecd-steel-committees-100th-session-in-paris",
-      "regions": [
-        "EU"
-      ],
-      "category": "價格／供需",
-      "summary": "來源新聞標題：EUROMETAL attended the OECD Steel Committee’s 100th session in Paris",
-      "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
-    },
-    {
-      "title": "UK to make declaration of melt and pour country mandatory for steel imports",
-      "date": "2026-11-20",
-      "source": "EUROMETAL",
-      "url": "https://eurometal.net/uk-to-make-declaration-of-melt-and-pour-country-mandatory-for-steel-imports/?utm_source=rss&utm_medium=rss&utm_campaign=uk-to-make-declaration-of-melt-and-pour-country-mandatory-for-steel-imports",
-      "regions": [
-        "UK",
-        "EU"
-      ],
-      "category": "價格／供需",
-      "summary": "來源新聞標題：UK to make declaration of melt and pour country mandatory for steel imports",
       "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
     }
   ]
