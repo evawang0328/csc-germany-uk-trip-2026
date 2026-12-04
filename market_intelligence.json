@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04 06:00",
+  "generated_at": "2026-12-04 19:28",
   "mode": "每日自動蒐集公開標題＋來源連結（不使用付費 AI）",
-  "warning": "部分來源更新失敗：EUROFER (HTTPError)",
+  "warning": "",
   "highlights": [
     {
       "region": "EU",
@@ -60,6 +60,57 @@
     }
   ],
   "items": [
+    {
+      "title": "Carlyle acquires German steel components maker Stahlkontor",
+      "date": "2026-12-04",
+      "source": "EUROMETAL",
+      "url": "https://eurometal.net/carlyle-acquires-german-steel-components-maker-stahlkontor/?utm_source=rss&utm_medium=rss&utm_campaign=carlyle-acquires-german-steel-components-maker-stahlkontor",
+      "regions": [
+        "DE",
+        "EU"
+      ],
+      "category": "價格／供需",
+      "summary": "來源新聞標題：Carlyle acquires German steel components maker Stahlkontor",
+      "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
+    },
+    {
+      "title": "UK launches AD probe on coated steel imports from four countries",
+      "date": "2026-12-04",
+      "source": "EUROMETAL",
+      "url": "https://eurometal.net/uk-launches-ad-probe-on-coated-steel-imports-from-four-countries/?utm_source=rss&utm_medium=rss&utm_campaign=uk-launches-ad-probe-on-coated-steel-imports-from-four-countries",
+      "regions": [
+        "UK",
+        "EU"
+      ],
+      "category": "價格／供需",
+      "summary": "來源新聞標題：UK launches AD probe on coated steel imports from four countries",
+      "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
+    },
+    {
+      "title": "Tighter, costlier imports bolster European mills’ hot-rolled coil price ambitions",
+      "date": "2026-12-04",
+      "source": "EUROMETAL",
+      "url": "https://eurometal.net/tighter-costlier-imports-bolster-european-mills-hot-rolled-coil-price-ambitions/?utm_source=rss&utm_medium=rss&utm_campaign=tighter-costlier-imports-bolster-european-mills-hot-rolled-coil-price-ambitions",
+      "regions": [
+        "UK",
+        "EU"
+      ],
+      "category": "價格／供需",
+      "summary": "來源新聞標題：Tighter, costlier imports bolster European mills’ hot-rolled coil price ambitions",
+      "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
+    },
+    {
+      "title": "Italian steel mill shutdowns to continue until January 15 amid high energy costs, Federacciai president says",
+      "date": "2026-12-04",
+      "source": "EUROMETAL",
+      "url": "https://eurometal.net/italian-steel-mill-shutdowns-to-continue-until-january-15-amid-high-energy-costs-federacciai-president-says/?utm_source=rss&utm_medium=rss&utm_campaign=italian-steel-mill-shutdowns-to-continue-until-january-15-amid-high-energy-costs-federacciai-president-says",
+      "regions": [
+        "EU"
+      ],
+      "category": "價格／供需",
+      "summary": "來源新聞標題：Italian steel mill shutdowns to continue until January 15 amid high energy costs, Federacciai president says",
+      "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
+    },
     {
       "title": "UK Trade Tariff – Look Up Commodity Codes - GOV.UK",
       "date": "2026-12-04",
@@ -378,55 +429,6 @@
       "category": "價格／供需",
       "summary": "來源新聞標題：EU and UK agree to strengthen steel trade cooperation and link emissions trading systems",
       "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
-    },
-    {
-      "title": "Global steel excess capacity could exceed 700 million tonnes by the end of 2026",
-      "date": "2026-11-25",
-      "source": "EUROMETAL",
-      "url": "https://eurometal.net/global-steel-excess-capacity-could-exceed-700-million-tonnes-by-the-end-of-2026/?utm_source=rss&utm_medium=rss&utm_campaign=global-steel-excess-capacity-could-exceed-700-million-tonnes-by-the-end-of-2026",
-      "regions": [
-        "EU"
-      ],
-      "category": "產能鋼廠",
-      "summary": "來源新聞標題：Global steel excess capacity could exceed 700 million tonnes by the end of 2026",
-      "implication": "關注復產、產能利用率、交期及產量變化。"
-    },
-    {
-      "title": "October 2026 crude steel production - worldsteel.org",
-      "date": "2026-11-24",
-      "source": "worldsteel",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZTR3NkFjLThuS3ZielJyaEIzQ1hHaHpKX05FdUVIZjNSTXRmX3Y3ZGFLYkYxZ0lUaHpMMnNNbElBbUV4YmhjY05nV3BZVGdKS1dYVktQemZvNk0yMHVfUlkwYzlfWWxjWWNuSW1WZUJUZmY3QWNFOG1naWYtV3oxbllqNmxxMkJmOHVKZDBR?oc=5",
-      "regions": [
-        "EU"
-      ],
-      "category": "產能鋼廠",
-      "summary": "來源新聞標題：October 2026 crude steel production - worldsteel.org",
-      "implication": "關注復產、產能利用率、交期及產量變化。"
-    },
-    {
-      "title": "Steel industry co-products - worldsteel.org",
-      "date": "2026-11-24",
-      "source": "worldsteel",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9VcGZOZEZQQi1iYkk2dGotNHJVTEZLbXVtVGp3c1NVXzk3SExEMzZHWm80LXZMc2stTVFXSHdiN3pGNC1TdTVMM3ZSUTV1OFdiaU1VNk92NVNGVWYzeHZTWTVINnNnaHd4cVEyVjBsS0JPQXlIOURj?oc=5",
-      "regions": [
-        "EU"
-      ],
-      "category": "下游需求",
-      "summary": "來源新聞標題：Steel industry co-products - worldsteel.org",
-      "implication": "留意下游客戶實際拉貨及中鋼產品規格需求。"
-    },
-    {
-      "title": "UK imposes anti-dumping duty on steel plate from South Korea",
-      "date": "2026-11-21",
-      "source": "EUROMETAL",
-      "url": "https://eurometal.net/uk-imposes-anti-dumping-duty-on-steel-plate-from-south-korea/?utm_source=rss&utm_medium=rss&utm_campaign=uk-imposes-anti-dumping-duty-on-steel-plate-from-south-korea",
-      "regions": [
-        "UK",
-        "EU"
-      ],
-      "category": "政經政策",
-      "summary": "來源新聞標題：UK imposes anti-dumping duty on steel plate from South Korea",
-      "implication": "核對最新政策適用範圍與進口成本；以主管機關公告為準。"
     }
   ]
 }
