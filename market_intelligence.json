@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05 12:08",
+  "generated_at": "2026-12-07 12:05",
   "mode": "每日自動蒐集公開標題＋來源連結（不使用付費 AI）",
   "warning": "",
   "highlights": [
@@ -134,6 +134,18 @@
       "category": "價格／供需",
       "summary": "來源新聞標題：2026 Steel Statistical Yearbook published - worldsteel.org",
       "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
+    },
+    {
+      "title": "Construction building materials: commentary November 2026 - GOV.UK",
+      "date": "2026-12-03",
+      "source": "GOV.UK",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOajZyblRUeVFuZ0IydE5HZE1XNVFoc0lEODdfLTlxTEhYbk14WmpGakUtWHhiMUkzUF9lN0plc01WMmRUdF9uZjhSMWdXWDZKaDZlRWstbW1vZjV2S2tBcFZQTnliQTBfNnNvQzJqbVZmTFh1am9JMFBLMmNMTVFsRGtkbGFXVV9qZFJSR1ZJUVlKcHJJLXRLY1VSTGhmdnVRaGc2NEdfQUdDdVQ1ZzJ0dUZpZGlNX3YtSkJMbW1Gb01jcFkwT0FQc2NSUjM0OUVlcmdvUFpJaUx3ZFFQeUNOYUJOSkxVbzZZUkhZUg?oc=5",
+      "regions": [
+        "UK"
+      ],
+      "category": "下游需求",
+      "summary": "來源新聞標題：Construction building materials: commentary November 2026 - GOV.UK",
+      "implication": "留意下游客戶實際拉貨及中鋼產品規格需求。"
     },
     {
       "title": "European local hot-rolled coil prices remain stable; Danieli potentially partnering with Jindal for Italy’s ADI",
@@ -415,19 +427,6 @@
       ],
       "category": "價格／供需",
       "summary": "來源新聞標題：Polish rebar prices rise amid high energy costs",
-      "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
-    },
-    {
-      "title": "EU and UK agree to strengthen steel trade cooperation and link emissions trading systems",
-      "date": "2026-11-25",
-      "source": "EUROMETAL",
-      "url": "https://eurometal.net/eu-and-uk-agree-to-strengthen-steel-trade-cooperation-and-link-emissions-trading-systems/?utm_source=rss&utm_medium=rss&utm_campaign=eu-and-uk-agree-to-strengthen-steel-trade-cooperation-and-link-emissions-trading-systems",
-      "regions": [
-        "UK",
-        "EU"
-      ],
-      "category": "價格／供需",
-      "summary": "來源新聞標題：EU and UK agree to strengthen steel trade cooperation and link emissions trading systems",
       "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
     }
   ]
