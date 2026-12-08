@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07 12:05",
+  "generated_at": "2026-12-08 16:03",
   "mode": "每日自動蒐集公開標題＋來源連結（不使用付費 AI）",
   "warning": "",
   "highlights": [
@@ -60,6 +60,78 @@
     }
   ],
   "items": [
+    {
+      "title": "Survey highlights public support for maintaining European steel production and industrial decarbonisation",
+      "date": "2026-12-08",
+      "source": "EUROMETAL",
+      "url": "https://eurometal.net/survey-highlights-public-support-for-maintaining-european-steel-production-and-industrial-decarbonisation/?utm_source=rss&utm_medium=rss&utm_campaign=survey-highlights-public-support-for-maintaining-european-steel-production-and-industrial-decarbonisation",
+      "regions": [
+        "EU"
+      ],
+      "category": "下游需求",
+      "summary": "來源新聞標題：Survey highlights public support for maintaining European steel production and industrial decarbonisation",
+      "implication": "留意下游客戶實際拉貨及中鋼產品規格需求。"
+    },
+    {
+      "title": "European local steel plate market mostly stable on slow trading activity; slab prices slightly up",
+      "date": "2026-12-07",
+      "source": "EUROMETAL",
+      "url": "https://eurometal.net/european-local-steel-plate-market-mostly-stable-on-slow-trading-activity-slab-prices-slightly-up/?utm_source=rss&utm_medium=rss&utm_campaign=european-local-steel-plate-market-mostly-stable-on-slow-trading-activity-slab-prices-slightly-up",
+      "regions": [
+        "EU"
+      ],
+      "category": "價格／供需",
+      "summary": "來源新聞標題：European local steel plate market mostly stable on slow trading activity; slab prices slightly up",
+      "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
+    },
+    {
+      "title": "Feralpi halts output during peak energy hours",
+      "date": "2026-12-07",
+      "source": "EUROMETAL",
+      "url": "https://eurometal.net/feralpi-halts-output-during-peak-energy-hours/?utm_source=rss&utm_medium=rss&utm_campaign=feralpi-halts-output-during-peak-energy-hours",
+      "regions": [
+        "EU"
+      ],
+      "category": "價格／供需",
+      "summary": "來源新聞標題：Feralpi halts output during peak energy hours",
+      "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
+    },
+    {
+      "title": "NW European coil mills holding back offers",
+      "date": "2026-12-07",
+      "source": "EUROMETAL",
+      "url": "https://eurometal.net/nw-european-coil-mills-holding-back-offers/?utm_source=rss&utm_medium=rss&utm_campaign=nw-european-coil-mills-holding-back-offers",
+      "regions": [
+        "EU"
+      ],
+      "category": "價格／供需",
+      "summary": "來源新聞標題：NW European coil mills holding back offers",
+      "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
+    },
+    {
+      "title": "European longs market sees limited trade at high price requests mainly driven by costs",
+      "date": "2026-12-07",
+      "source": "EUROMETAL",
+      "url": "https://eurometal.net/european-longs-market-sees-limited-trade-at-high-price-requests-mainly-driven-by-costs/?utm_source=rss&utm_medium=rss&utm_campaign=european-longs-market-sees-limited-trade-at-high-price-requests-mainly-driven-by-costs",
+      "regions": [
+        "EU"
+      ],
+      "category": "價格／供需",
+      "summary": "來源新聞標題：European longs market sees limited trade at high price requests mainly driven by costs",
+      "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
+    },
+    {
+      "title": "New orders in manufacturing in October 2026: -3.1% on the previous month - Statistisches Bundesamt",
+      "date": "2026-12-07",
+      "source": "Destatis",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9EQU1reVQyV2FfdWhuZjJCQ2JLUG0yNklZVnJxTmNlWVRzTFRLbDBsUThIVXB6RzlmVTJIQ0prS0dVcjJVeWwydEhrZEFLdUVsQ0Mtbk85di1NdmZDb1I1ek9WdUI3MnMwUXc?oc=5",
+      "regions": [
+        "DE"
+      ],
+      "category": "下游需求",
+      "summary": "來源新聞標題：New orders in manufacturing in October 2026: -3.1% on the previous month - Statistisches Bundesamt",
+      "implication": "留意下游客戶實際拉貨及中鋼產品規格需求。"
+    },
     {
       "title": "UK Trade Tariff – Look Up Commodity Codes - GOV.UK",
       "date": "2026-12-05",
@@ -354,79 +426,6 @@
       ],
       "category": "價格／供需",
       "summary": "來源新聞標題：Whole steel value chain should join appeals",
-      "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
-    },
-    {
-      "title": "German steel distributors’ October sales fall faster than stocks",
-      "date": "2026-11-27",
-      "source": "EUROMETAL",
-      "url": "https://eurometal.net/german-steel-distributors-october-sales-fall-faster-than-stocks/?utm_source=rss&utm_medium=rss&utm_campaign=german-steel-distributors-october-sales-fall-faster-than-stocks",
-      "regions": [
-        "DE",
-        "EU"
-      ],
-      "category": "價格／供需",
-      "summary": "來源新聞標題：German steel distributors’ October sales fall faster than stocks",
-      "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
-    },
-    {
-      "title": "EUROMETAL Steel Trade Day 2026: Polish steel market struggles with structural changes in demand",
-      "date": "2026-11-26",
-      "source": "EUROMETAL",
-      "url": "https://eurometal.net/eurometal-steel-trade-day-2026-polish-steel-market-struggles-with-structural-changes-in-demand/?utm_source=rss&utm_medium=rss&utm_campaign=eurometal-steel-trade-day-2026-polish-steel-market-struggles-with-structural-changes-in-demand",
-      "regions": [
-        "EU"
-      ],
-      "category": "價格／供需",
-      "summary": "來源新聞標題：EUROMETAL Steel Trade Day 2026: Polish steel market struggles with structural changes in demand",
-      "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
-    },
-    {
-      "title": "ArcelorMittal increases coil prices across Europe",
-      "date": "2026-11-26",
-      "source": "EUROMETAL",
-      "url": "https://eurometal.net/arcelormittal-increases-coil-prices-across-europe/?utm_source=rss&utm_medium=rss&utm_campaign=arcelormittal-increases-coil-prices-across-europe",
-      "regions": [
-        "EU"
-      ],
-      "category": "價格／供需",
-      "summary": "來源新聞標題：ArcelorMittal increases coil prices across Europe",
-      "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
-    },
-    {
-      "title": "EU steel needs protection, preference: EUROMETAL’s Steel Trade Day",
-      "date": "2026-11-26",
-      "source": "EUROMETAL",
-      "url": "https://eurometal.net/eu-steel-needs-protection-preference-eurometals-steel-trade-day/?utm_source=rss&utm_medium=rss&utm_campaign=eu-steel-needs-protection-preference-eurometals-steel-trade-day",
-      "regions": [
-        "EU"
-      ],
-      "category": "價格／供需",
-      "summary": "來源新聞標題：EU steel needs protection, preference: EUROMETAL’s Steel Trade Day",
-      "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
-    },
-    {
-      "title": "European hot-rolled coil prices rise following mills’ push for higher prices for early 2027 deliveries",
-      "date": "2026-11-25",
-      "source": "EUROMETAL",
-      "url": "https://eurometal.net/european-hot-rolled-coil-prices-rise-following-mills-push-for-higher-prices-for-early-2027-deliveries/?utm_source=rss&utm_medium=rss&utm_campaign=european-hot-rolled-coil-prices-rise-following-mills-push-for-higher-prices-for-early-2027-deliveries",
-      "regions": [
-        "EU"
-      ],
-      "category": "價格／供需",
-      "summary": "來源新聞標題：European hot-rolled coil prices rise following mills’ push for higher prices for early 2027 deliveries",
-      "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
-    },
-    {
-      "title": "Polish rebar prices rise amid high energy costs",
-      "date": "2026-11-25",
-      "source": "EUROMETAL",
-      "url": "https://eurometal.net/polish-rebar-prices-rise-amid-high-energy-costs/?utm_source=rss&utm_medium=rss&utm_campaign=polish-rebar-prices-rise-amid-high-energy-costs",
-      "regions": [
-        "EU"
-      ],
-      "category": "價格／供需",
-      "summary": "來源新聞標題：Polish rebar prices rise amid high energy costs",
       "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
     }
   ]
