@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08 16:03",
+  "generated_at": "2026-12-09 15:32",
   "mode": "每日自動蒐集公開標題＋來源連結（不使用付費 AI）",
   "warning": "",
   "highlights": [
@@ -73,6 +73,18 @@
       "implication": "留意下游客戶實際拉貨及中鋼產品規格需求。"
     },
     {
+      "title": "Production in October 2026: -2.8% on the previous month - German Federal Statistical Office - Statistisches Bundesamt",
+      "date": "2026-12-08",
+      "source": "Destatis",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9YY3JqdklHR2VXeUYtVUJWdWg0bW83X0FDMTZMaWRfUnJacEpxa0tNclRwM2lWaERvS3RoX0x2LUtWX1hkdTVBRTdKNldlZkJUSDZ4MUx6cmxfQ21SRjlTSkFtVmhiVmk4dGc?oc=5",
+      "regions": [
+        "DE"
+      ],
+      "category": "產能鋼廠",
+      "summary": "來源新聞標題：Production in October 2026: -2.8% on the previous month - German Federal Statistical Office - Statistisches Bundesamt",
+      "implication": "關注復產、產能利用率、交期及產量變化。"
+    },
+    {
       "title": "European local steel plate market mostly stable on slow trading activity; slab prices slightly up",
       "date": "2026-12-07",
       "source": "EUROMETAL",
@@ -119,6 +131,18 @@
       "category": "價格／供需",
       "summary": "來源新聞標題：European longs market sees limited trade at high price requests mainly driven by costs",
       "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
+    },
+    {
+      "title": "New orders in manufacturing in October 2026: -3.1% on the previous month - German Federal Statistical Office - Statistisches Bundesamt",
+      "date": "2026-12-07",
+      "source": "Destatis",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9EQU1reVQyV2FfdWhuZjJCQ2JLUG0yNklZVnJxTmNlWVRzTFRLbDBsUThIVXB6RzlmVTJIQ0prS0dVcjJVeWwydEhrZEFLdUVsQ0Mtbk85di1NdmZDb1I1ek9WdUI3MnMwUXc?oc=5",
+      "regions": [
+        "DE"
+      ],
+      "category": "下游需求",
+      "summary": "來源新聞標題：New orders in manufacturing in October 2026: -3.1% on the previous month - German Federal Statistical Office - Statistisches Bundesamt",
+      "implication": "留意下游客戶實際拉貨及中鋼產品規格需求。"
     },
     {
       "title": "New orders in manufacturing in October 2026: -3.1% on the previous month - Statistisches Bundesamt",
@@ -402,30 +426,6 @@
       ],
       "category": "價格／供需",
       "summary": "來源新聞標題：EU Steel Distribution: Price expectations strengthen as distributors remain cautious about demand recovery",
-      "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
-    },
-    {
-      "title": "European rebar prices rise amid production cuts, high energy costs",
-      "date": "2026-11-27",
-      "source": "EUROMETAL",
-      "url": "https://eurometal.net/european-rebar-prices-rise-amid-production-cuts-high-energy-costs/?utm_source=rss&utm_medium=rss&utm_campaign=european-rebar-prices-rise-amid-production-cuts-high-energy-costs",
-      "regions": [
-        "EU"
-      ],
-      "category": "價格／供需",
-      "summary": "來源新聞標題：European rebar prices rise amid production cuts, high energy costs",
-      "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
-    },
-    {
-      "title": "Whole steel value chain should join appeals",
-      "date": "2026-11-27",
-      "source": "EUROMETAL",
-      "url": "https://eurometal.net/whole-steel-value-chain-should-join-appeals/?utm_source=rss&utm_medium=rss&utm_campaign=whole-steel-value-chain-should-join-appeals",
-      "regions": [
-        "EU"
-      ],
-      "category": "價格／供需",
-      "summary": "來源新聞標題：Whole steel value chain should join appeals",
       "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
     }
   ]
