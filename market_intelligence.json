@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09 15:32",
+  "generated_at": "2026-12-10 19:09",
   "mode": "每日自動蒐集公開標題＋來源連結（不使用付費 AI）",
   "warning": "",
   "highlights": [
@@ -61,16 +61,76 @@
   ],
   "items": [
     {
-      "title": "Survey highlights public support for maintaining European steel production and industrial decarbonisation",
-      "date": "2026-12-08",
+      "title": "Primetals to supply 180-tonne electric arc furnace to Nippon Steel Slovakia",
+      "date": "2026-12-09",
       "source": "EUROMETAL",
-      "url": "https://eurometal.net/survey-highlights-public-support-for-maintaining-european-steel-production-and-industrial-decarbonisation/?utm_source=rss&utm_medium=rss&utm_campaign=survey-highlights-public-support-for-maintaining-european-steel-production-and-industrial-decarbonisation",
+      "url": "https://eurometal.net/primetals-to-supply-180-tonne-electric-arc-furnace-to-nippon-steel-slovakia/?utm_source=rss&utm_medium=rss&utm_campaign=primetals-to-supply-180-tonne-electric-arc-furnace-to-nippon-steel-slovakia",
+      "regions": [
+        "EU"
+      ],
+      "category": "價格／供需",
+      "summary": "來源新聞標題：Primetals to supply 180-tonne electric arc furnace to Nippon Steel Slovakia",
+      "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
+    },
+    {
+      "title": "EBRD to invest up to EUR 24 million in Donalam’s Romanian steel plant",
+      "date": "2026-12-09",
+      "source": "EUROMETAL",
+      "url": "https://eurometal.net/ebrd-to-invest-up-to-eur-24-million-in-donalams-romanian-steel-plant/?utm_source=rss&utm_medium=rss&utm_campaign=ebrd-to-invest-up-to-eur-24-million-in-donalams-romanian-steel-plant",
+      "regions": [
+        "EU"
+      ],
+      "category": "產能鋼廠",
+      "summary": "來源新聞標題：EBRD to invest up to EUR 24 million in Donalam’s Romanian steel plant",
+      "implication": "關注復產、產能利用率、交期及產量變化。"
+    },
+    {
+      "title": "Tenaris completes acquisition of Romania’s Artrom Steel Tubes",
+      "date": "2026-12-09",
+      "source": "EUROMETAL",
+      "url": "https://eurometal.net/tenaris-completes-acquisition-of-romanias-artrom-steel-tubes/?utm_source=rss&utm_medium=rss&utm_campaign=tenaris-completes-acquisition-of-romanias-artrom-steel-tubes",
+      "regions": [
+        "EU"
+      ],
+      "category": "價格／供需",
+      "summary": "來源新聞標題：Tenaris completes acquisition of Romania’s Artrom Steel Tubes",
+      "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
+    },
+    {
+      "title": "France’s metal industry output up 0.1 percent in October 2026 from September",
+      "date": "2026-12-09",
+      "source": "EUROMETAL",
+      "url": "https://eurometal.net/frances-metal-industry-output-up-0-1-percent-in-october-2026-from-september/?utm_source=rss&utm_medium=rss&utm_campaign=frances-metal-industry-output-up-0-1-percent-in-october-2026-from-september",
       "regions": [
         "EU"
       ],
       "category": "下游需求",
-      "summary": "來源新聞標題：Survey highlights public support for maintaining European steel production and industrial decarbonisation",
+      "summary": "來源新聞標題：France’s metal industry output up 0.1 percent in October 2026 from September",
       "implication": "留意下游客戶實際拉貨及中鋼產品規格需求。"
+    },
+    {
+      "title": "Italian hot-rolled coil prices rise on tight supply; Northern Europe mostly quiet",
+      "date": "2026-12-09",
+      "source": "EUROMETAL",
+      "url": "https://eurometal.net/italian-hot-rolled-coil-prices-rise-on-tight-supply-northern-europe-mostly-quiet/?utm_source=rss&utm_medium=rss&utm_campaign=italian-hot-rolled-coil-prices-rise-on-tight-supply-northern-europe-mostly-quiet",
+      "regions": [
+        "EU"
+      ],
+      "category": "價格／供需",
+      "summary": "來源新聞標題：Italian hot-rolled coil prices rise on tight supply; Northern Europe mostly quiet",
+      "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
+    },
+    {
+      "title": "Polish long steel prices strengthen amid high production costs, improving demand",
+      "date": "2026-12-09",
+      "source": "EUROMETAL",
+      "url": "https://eurometal.net/polish-long-steel-prices-strengthen-amid-high-production-costs-improving-demand/?utm_source=rss&utm_medium=rss&utm_campaign=polish-long-steel-prices-strengthen-amid-high-production-costs-improving-demand",
+      "regions": [
+        "EU"
+      ],
+      "category": "價格／供需",
+      "summary": "來源新聞標題：Polish long steel prices strengthen amid high production costs, improving demand",
+      "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
     },
     {
       "title": "Production in October 2026: -2.8% on the previous month - German Federal Statistical Office - Statistisches Bundesamt",
@@ -83,6 +143,30 @@
       "category": "產能鋼廠",
       "summary": "來源新聞標題：Production in October 2026: -2.8% on the previous month - German Federal Statistical Office - Statistisches Bundesamt",
       "implication": "關注復產、產能利用率、交期及產量變化。"
+    },
+    {
+      "title": "Survey highlights public support for maintaining European steel production and industrial decarbonisation",
+      "date": "2026-12-08",
+      "source": "EUROMETAL",
+      "url": "https://eurometal.net/survey-highlights-public-support-for-maintaining-european-steel-production-and-industrial-decarbonisation/?utm_source=rss&utm_medium=rss&utm_campaign=survey-highlights-public-support-for-maintaining-european-steel-production-and-industrial-decarbonisation",
+      "regions": [
+        "EU"
+      ],
+      "category": "下游需求",
+      "summary": "來源新聞標題：Survey highlights public support for maintaining European steel production and industrial decarbonisation",
+      "implication": "留意下游客戶實際拉貨及中鋼產品規格需求。"
+    },
+    {
+      "title": "New orders in manufacturing in October 2026: -3.1% on the previous month - German Federal Statistical Office - Statistisches Bundesamt",
+      "date": "2026-12-07",
+      "source": "Destatis",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9EQU1reVQyV2FfdWhuZjJCQ2JLUG0yNklZVnJxTmNlWVRzTFRLbDBsUThIVXB6RzlmVTJIQ0prS0dVcjJVeWwydEhrZEFLdUVsQ0Mtbk85di1NdmZDb1I1ek9WdUI3MnMwUXc?oc=5",
+      "regions": [
+        "DE"
+      ],
+      "category": "下游需求",
+      "summary": "來源新聞標題：New orders in manufacturing in October 2026: -3.1% on the previous month - German Federal Statistical Office - Statistisches Bundesamt",
+      "implication": "留意下游客戶實際拉貨及中鋼產品規格需求。"
     },
     {
       "title": "European local steel plate market mostly stable on slow trading activity; slab prices slightly up",
@@ -131,18 +215,6 @@
       "category": "價格／供需",
       "summary": "來源新聞標題：European longs market sees limited trade at high price requests mainly driven by costs",
       "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
-    },
-    {
-      "title": "New orders in manufacturing in October 2026: -3.1% on the previous month - German Federal Statistical Office - Statistisches Bundesamt",
-      "date": "2026-12-07",
-      "source": "Destatis",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9EQU1reVQyV2FfdWhuZjJCQ2JLUG0yNklZVnJxTmNlWVRzTFRLbDBsUThIVXB6RzlmVTJIQ0prS0dVcjJVeWwydEhrZEFLdUVsQ0Mtbk85di1NdmZDb1I1ek9WdUI3MnMwUXc?oc=5",
-      "regions": [
-        "DE"
-      ],
-      "category": "下游需求",
-      "summary": "來源新聞標題：New orders in manufacturing in October 2026: -3.1% on the previous month - German Federal Statistical Office - Statistisches Bundesamt",
-      "implication": "留意下游客戶實際拉貨及中鋼產品規格需求。"
     },
     {
       "title": "New orders in manufacturing in October 2026: -3.1% on the previous month - Statistisches Bundesamt",
@@ -352,80 +424,6 @@
       ],
       "category": "價格／供需",
       "summary": "來源新聞標題：Euro-Mit Staal installs slitter for electrical steel",
-      "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
-    },
-    {
-      "title": "UK Trade Tariff – Find commodity codes - GOV.UK",
-      "date": "2026-12-01",
-      "source": "GOV.UK",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5hX0dwci1zb1YxNE5BVElXQjRrcXlfX3did09IX3hqX2U3NlMyNWx2aXhrd01vTy01cFA5dzVsOFVxdlRtS1pwTjVTOWF1YUhJLU1zLVRORUFXbkZBZDRaTVl1TG8?oc=5",
-      "regions": [
-        "UK"
-      ],
-      "category": "政經政策",
-      "summary": "來源新聞標題：UK Trade Tariff – Find commodity codes - GOV.UK",
-      "implication": "核對最新政策適用範圍與進口成本；以主管機關公告為準。"
-    },
-    {
-      "title": "Italian steel plate prices rise as trading activity picks up; Northern Europe stable",
-      "date": "2026-11-30",
-      "source": "EUROMETAL",
-      "url": "https://eurometal.net/italian-steel-plate-prices-rise-as-trading-activity-picks-up-northern-europe-stable/?utm_source=rss&utm_medium=rss&utm_campaign=italian-steel-plate-prices-rise-as-trading-activity-picks-up-northern-europe-stable",
-      "regions": [
-        "EU"
-      ],
-      "category": "價格／供需",
-      "summary": "來源新聞標題：Italian steel plate prices rise as trading activity picks up; Northern Europe stable",
-      "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
-    },
-    {
-      "title": "European coil and green steel round-up: EU coil prices move higher amid restocking trend",
-      "date": "2026-11-30",
-      "source": "EUROMETAL",
-      "url": "https://eurometal.net/european-coil-and-green-steel-round-up-eu-coil-prices-move-higher-amid-restocking-trend/?utm_source=rss&utm_medium=rss&utm_campaign=european-coil-and-green-steel-round-up-eu-coil-prices-move-higher-amid-restocking-trend",
-      "regions": [
-        "EU"
-      ],
-      "category": "價格／供需",
-      "summary": "來源新聞標題：European coil and green steel round-up: EU coil prices move higher amid restocking trend",
-      "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
-    },
-    {
-      "title": "European heavy plate round-up: EU heavy plate prices increase as demand improves",
-      "date": "2026-11-30",
-      "source": "EUROMETAL",
-      "url": "https://eurometal.net/european-heavy-plate-round-up-eu-heavy-plate-prices-increase-as-demand-improves/?utm_source=rss&utm_medium=rss&utm_campaign=european-heavy-plate-round-up-eu-heavy-plate-prices-increase-as-demand-improves",
-      "regions": [
-        "EU"
-      ],
-      "category": "價格／供需",
-      "summary": "來源新聞標題：European heavy plate round-up: EU heavy plate prices increase as demand improves",
-      "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
-    },
-    {
-      "title": "European steel distribution faces restructuring amid tighter import restrictions",
-      "date": "2026-11-28",
-      "source": "EUROMETAL",
-      "url": "https://eurometal.net/european-steel-distribution-faces-restructuring-amid-tighter-import-restrictions/?utm_source=rss&utm_medium=rss&utm_campaign=european-steel-distribution-faces-restructuring-amid-tighter-import-restrictions",
-      "regions": [
-        "UK",
-        "EU"
-      ],
-      "category": "價格／供需",
-      "summary": "來源新聞標題：European steel distribution faces restructuring amid tighter import restrictions",
-      "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
-    },
-    {
-      "title": "EU Steel Distribution: Price expectations strengthen as distributors remain cautious about demand recovery",
-      "date": "2026-11-28",
-      "source": "EUROMETAL",
-      "url": "https://eurometal.net/eu-steel-distribution-price-expectations-strengthen-as-distributors-remain-cautious-about-demand-recovery/?utm_source=rss&utm_medium=rss&utm_campaign=eu-steel-distribution-price-expectations-strengthen-as-distributors-remain-cautious-about-demand-recovery",
-      "regions": [
-        "UK",
-        "EU"
-      ],
-      "category": "價格／供需",
-      "summary": "來源新聞標題：EU Steel Distribution: Price expectations strengthen as distributors remain cautious about demand recovery",
       "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
     }
   ]
