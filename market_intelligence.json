@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10 19:09",
+  "generated_at": "2026-12-11 19:57",
   "mode": "每日自動蒐集公開標題＋來源連結（不使用付費 AI）",
-  "warning": "",
+  "warning": "部分來源更新失敗：Eurostat (HTTPError)",
   "highlights": [
     {
       "region": "EU",
@@ -60,6 +60,78 @@
     }
   ],
   "items": [
+    {
+      "title": "Assofermet Acciai: Italian steel demand remains weak as further price rises loom for early 2027",
+      "date": "2026-12-11",
+      "source": "EUROMETAL",
+      "url": "https://eurometal.net/assofermet-acciai-italian-steel-demand-remains-weak-as-further-price-rises-loom-for-early-2027/?utm_source=rss&utm_medium=rss&utm_campaign=assofermet-acciai-italian-steel-demand-remains-weak-as-further-price-rises-loom-for-early-2027",
+      "regions": [
+        "EU"
+      ],
+      "category": "價格／供需",
+      "summary": "來源新聞標題：Assofermet Acciai: Italian steel demand remains weak as further price rises loom for early 2027",
+      "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
+    },
+    {
+      "title": "European long steel prices mostly stable amid weak demand, high energy costs",
+      "date": "2026-12-11",
+      "source": "EUROMETAL",
+      "url": "https://eurometal.net/european-long-steel-prices-mostly-stable-amid-weak-demand-high-energy-costs/?utm_source=rss&utm_medium=rss&utm_campaign=european-long-steel-prices-mostly-stable-amid-weak-demand-high-energy-costs",
+      "regions": [
+        "EU"
+      ],
+      "category": "價格／供需",
+      "summary": "來源新聞標題：European long steel prices mostly stable amid weak demand, high energy costs",
+      "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
+    },
+    {
+      "title": "European hot-rolled coil prices strengthen amid tighter import, domestic supply",
+      "date": "2026-12-11",
+      "source": "EUROMETAL",
+      "url": "https://eurometal.net/european-hot-rolled-coil-prices-strengthen-amid-tighter-import-domestic-supply/?utm_source=rss&utm_medium=rss&utm_campaign=european-hot-rolled-coil-prices-strengthen-amid-tighter-import-domestic-supply",
+      "regions": [
+        "EU"
+      ],
+      "category": "價格／供需",
+      "summary": "來源新聞標題：European hot-rolled coil prices strengthen amid tighter import, domestic supply",
+      "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
+    },
+    {
+      "title": "Annual European coil contract talks make progress",
+      "date": "2026-12-11",
+      "source": "EUROMETAL",
+      "url": "https://eurometal.net/annual-european-coil-contract-talks-make-progress/?utm_source=rss&utm_medium=rss&utm_campaign=annual-european-coil-contract-talks-make-progress",
+      "regions": [
+        "EU"
+      ],
+      "category": "價格／供需",
+      "summary": "來源新聞標題：Annual European coil contract talks make progress",
+      "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
+    },
+    {
+      "title": "WTO examines European Union trade policy and practices",
+      "date": "2026-12-11",
+      "source": "EUROMETAL",
+      "url": "https://eurometal.net/wto-examines-european-union-trade-policy-and-practices/?utm_source=rss&utm_medium=rss&utm_campaign=wto-examines-european-union-trade-policy-and-practices",
+      "regions": [
+        "EU"
+      ],
+      "category": "政經政策",
+      "summary": "來源新聞標題：WTO examines European Union trade policy and practices",
+      "implication": "核對最新政策適用範圍與進口成本；以主管機關公告為準。"
+    },
+    {
+      "title": "European Commission proposes stronger trade defence instruments and supply chain diversification measures",
+      "date": "2026-12-11",
+      "source": "EUROMETAL",
+      "url": "https://eurometal.net/european-commission-proposes-stronger-trade-defence-instruments-and-supply-chain-diversification-measures/?utm_source=rss&utm_medium=rss&utm_campaign=european-commission-proposes-stronger-trade-defence-instruments-and-supply-chain-diversification-measures",
+      "regions": [
+        "EU"
+      ],
+      "category": "政經政策",
+      "summary": "來源新聞標題：European Commission proposes stronger trade defence instruments and supply chain diversification measures",
+      "implication": "核對最新政策適用範圍與進口成本；以主管機關公告為準。"
+    },
     {
       "title": "Primetals to supply 180-tonne electric arc furnace to Nippon Steel Slovakia",
       "date": "2026-12-09",
@@ -350,80 +422,6 @@
       ],
       "category": "價格／供需",
       "summary": "來源新聞標題：European domestic HRC prices firm as restocking, import restrictions support mills’ pricing power",
-      "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
-    },
-    {
-      "title": "UK Steel urges government to reverse early CBAM exemption for EU steel imports",
-      "date": "2026-12-02",
-      "source": "EUROMETAL",
-      "url": "https://eurometal.net/uk-steel-urges-government-to-reverse-early-cbam-exemption-for-eu-steel-imports/?utm_source=rss&utm_medium=rss&utm_campaign=uk-steel-urges-government-to-reverse-early-cbam-exemption-for-eu-steel-imports",
-      "regions": [
-        "UK",
-        "EU"
-      ],
-      "category": "政經政策",
-      "summary": "來源新聞標題：UK Steel urges government to reverse early CBAM exemption for EU steel imports",
-      "implication": "核對最新政策適用範圍與進口成本；以主管機關公告為準。"
-    },
-    {
-      "title": "Tight supply supports Italian hot-rolled coil prices; Arvedi’s downstream expansion draws attention",
-      "date": "2026-12-02",
-      "source": "EUROMETAL",
-      "url": "https://eurometal.net/tight-supply-supports-italian-hot-rolled-coil-prices-arvedis-downstream-expansion-draws-attention/?utm_source=rss&utm_medium=rss&utm_campaign=tight-supply-supports-italian-hot-rolled-coil-prices-arvedis-downstream-expansion-draws-attention",
-      "regions": [
-        "EU"
-      ],
-      "category": "價格／供需",
-      "summary": "來源新聞標題：Tight supply supports Italian hot-rolled coil prices; Arvedi’s downstream expansion draws attention",
-      "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
-    },
-    {
-      "title": "Polish long steel prices rise amid high production costs",
-      "date": "2026-12-02",
-      "source": "EUROMETAL",
-      "url": "https://eurometal.net/polish-long-steel-prices-rise-amid-high-production-costs/?utm_source=rss&utm_medium=rss&utm_campaign=polish-long-steel-prices-rise-amid-high-production-costs",
-      "regions": [
-        "EU"
-      ],
-      "category": "價格／供需",
-      "summary": "來源新聞標題：Polish long steel prices rise amid high production costs",
-      "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
-    },
-    {
-      "title": "ISMM Group acquires 70% stake in Czech metals distributor CS STEEL Holding",
-      "date": "2026-12-01",
-      "source": "EUROMETAL",
-      "url": "https://eurometal.net/ismm-group-acquires-70-stake-in-czech-metals-distributor-cs-steel-holding/?utm_source=rss&utm_medium=rss&utm_campaign=ismm-group-acquires-70-stake-in-czech-metals-distributor-cs-steel-holding",
-      "regions": [
-        "EU"
-      ],
-      "category": "價格／供需",
-      "summary": "來源新聞標題：ISMM Group acquires 70% stake in Czech metals distributor CS STEEL Holding",
-      "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
-    },
-    {
-      "title": "British Steel acquires Liberty Merchant Bar assets",
-      "date": "2026-12-01",
-      "source": "EUROMETAL",
-      "url": "https://eurometal.net/british-steel-acquires-liberty-merchant-bar-assets/?utm_source=rss&utm_medium=rss&utm_campaign=british-steel-acquires-liberty-merchant-bar-assets",
-      "regions": [
-        "UK",
-        "EU"
-      ],
-      "category": "價格／供需",
-      "summary": "來源新聞標題：British Steel acquires Liberty Merchant Bar assets",
-      "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
-    },
-    {
-      "title": "Euro-Mit Staal installs slitter for electrical steel",
-      "date": "2026-12-01",
-      "source": "EUROMETAL",
-      "url": "https://eurometal.net/euro-mit-staal-installs-slitter-for-electrical-steel/?utm_source=rss&utm_medium=rss&utm_campaign=euro-mit-staal-installs-slitter-for-electrical-steel",
-      "regions": [
-        "EU"
-      ],
-      "category": "價格／供需",
-      "summary": "來源新聞標題：Euro-Mit Staal installs slitter for electrical steel",
       "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
     }
   ]
