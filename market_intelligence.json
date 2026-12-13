@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12 20:13",
+  "generated_at": "2026-12-13 17:55",
   "mode": "每日自動蒐集公開標題＋來源連結（不使用付費 AI）",
   "warning": "",
   "highlights": [
@@ -131,6 +131,30 @@
       "category": "政經政策",
       "summary": "來源新聞標題：European Commission proposes stronger trade defence instruments and supply chain diversification measures",
       "implication": "核對最新政策適用範圍與進口成本；以主管機關公告為準。"
+    },
+    {
+      "title": "Construction output in Great Britain: October 2026 - Office for National Statistics",
+      "date": "2026-12-11",
+      "source": "ONS",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMnBZUmh1ay1WT1N0NlVSOVNRaUhHTkJSRWE0SmhNWEtyVlk0Q1ZiX0NKbmgzOThCLUVRbl9LYTNUbEtvTGhQZkxjS19qRFNWU0Vfc0JpWWFDS2xLNGVMdVoyUDRyamg0T0xrc2pBVGxuZFNJXzFrNU5MZkhvRGhkTlZYZzBWYlotZTZxcmZwUEN4ckhKbkFPWC1vZ1BmczZxdENFbnU4VzhYajBJSi1rRlJOaUtUczdKTGNBYVR2ZDY?oc=5",
+      "regions": [
+        "UK"
+      ],
+      "category": "下游需求",
+      "summary": "來源新聞標題：Construction output in Great Britain: October 2026 - Office for National Statistics",
+      "implication": "留意下游客戶實際拉貨及中鋼產品規格需求。"
+    },
+    {
+      "title": "Index of Production, UK: October 2026 - Office for National Statistics",
+      "date": "2026-12-11",
+      "source": "ONS",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQ3R5bTM2NzczR0hxZW0wNTB6dW5BOEJ5OEhqZjlBcWs4TUtZdGUxclhBZGFMSmxxdXloSkdodnNpYWg5d3RZNlRMcmlyU3NlUzl0bk9GbkZnVFpnRXhOdHo2cWt5RHpQYjNJaDcwNk12enRhY0duSEVYblFGRWRoNXpXNGZuZWl6RHhzUU9aTk9YXzNfQ0xLM01oV05pZEJlUEZLbWJ0TllmR0E?oc=5",
+      "regions": [
+        "UK"
+      ],
+      "category": "產能鋼廠",
+      "summary": "來源新聞標題：Index of Production, UK: October 2026 - Office for National Statistics",
+      "implication": "關注復產、產能利用率、交期及產量變化。"
     },
     {
       "title": "Foreign trade - German Federal Statistical Office - Statistisches Bundesamt",
@@ -397,30 +421,6 @@
       ],
       "category": "下游需求",
       "summary": "來源新聞標題：Construction building materials: commentary November 2026 - GOV.UK",
-      "implication": "留意下游客戶實際拉貨及中鋼產品規格需求。"
-    },
-    {
-      "title": "European local hot-rolled coil prices remain stable; Danieli potentially partnering with Jindal for Italy’s ADI",
-      "date": "2026-12-03",
-      "source": "EUROMETAL",
-      "url": "https://eurometal.net/european-local-hot-rolled-coil-prices-remain-stable-danieli-potentially-partnering-with-jindal-for-italys-adi/?utm_source=rss&utm_medium=rss&utm_campaign=european-local-hot-rolled-coil-prices-remain-stable-danieli-potentially-partnering-with-jindal-for-italys-adi",
-      "regions": [
-        "EU"
-      ],
-      "category": "價格／供需",
-      "summary": "來源新聞標題：European local hot-rolled coil prices remain stable; Danieli potentially partnering with Jindal for Italy’s ADI",
-      "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
-    },
-    {
-      "title": "Ford announces end of vehicle production in Cologne",
-      "date": "2026-12-03",
-      "source": "EUROMETAL",
-      "url": "https://eurometal.net/ford-announces-end-of-vehicle-production-in-cologne/?utm_source=rss&utm_medium=rss&utm_campaign=ford-announces-end-of-vehicle-production-in-cologne",
-      "regions": [
-        "EU"
-      ],
-      "category": "下游需求",
-      "summary": "來源新聞標題：Ford announces end of vehicle production in Cologne",
       "implication": "留意下游客戶實際拉貨及中鋼產品規格需求。"
     }
   ]
