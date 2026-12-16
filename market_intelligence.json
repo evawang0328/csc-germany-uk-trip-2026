@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16 00:29",
+  "generated_at": "2026-12-16 18:06",
   "mode": "每日自動蒐集公開標題＋來源連結（不使用付費 AI）",
   "warning": "",
   "highlights": [
@@ -60,6 +60,31 @@
     }
   ],
   "items": [
+    {
+      "title": "Noksel seeks land for spiral-welded steel pipe plant at Spain’s Port of Almería",
+      "date": "2026-12-16",
+      "source": "EUROMETAL",
+      "url": "https://eurometal.net/noksel-seeks-land-for-spiral-welded-steel-pipe-plant-at-spains-port-of-almeria/?utm_source=rss&utm_medium=rss&utm_campaign=noksel-seeks-land-for-spiral-welded-steel-pipe-plant-at-spains-port-of-almeria",
+      "regions": [
+        "EU"
+      ],
+      "category": "產能鋼廠",
+      "summary": "來源新聞標題：Noksel seeks land for spiral-welded steel pipe plant at Spain’s Port of Almería",
+      "implication": "關注復產、產能利用率、交期及產量變化。"
+    },
+    {
+      "title": "USP Steels, ArcelorMittal partner on high-strength steel in UK",
+      "date": "2026-12-16",
+      "source": "EUROMETAL",
+      "url": "https://eurometal.net/usp-steels-arcelormittal-partner-on-high-strength-steel-in-uk/?utm_source=rss&utm_medium=rss&utm_campaign=usp-steels-arcelormittal-partner-on-high-strength-steel-in-uk",
+      "regions": [
+        "UK",
+        "EU"
+      ],
+      "category": "產能鋼廠",
+      "summary": "來源新聞標題：USP Steels, ArcelorMittal partner on high-strength steel in UK",
+      "implication": "關注復產、產能利用率、交期及產量變化。"
+    },
     {
       "title": "ArcelorMittal moves ahead with delayed investment in higher-value steel at Sagunto",
       "date": "2026-12-15",
@@ -396,30 +421,6 @@
       ],
       "category": "價格／供需",
       "summary": "來源新聞標題：European local steel plate market mostly stable on slow trading activity; slab prices slightly up",
-      "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
-    },
-    {
-      "title": "Feralpi halts output during peak energy hours",
-      "date": "2026-12-07",
-      "source": "EUROMETAL",
-      "url": "https://eurometal.net/feralpi-halts-output-during-peak-energy-hours/?utm_source=rss&utm_medium=rss&utm_campaign=feralpi-halts-output-during-peak-energy-hours",
-      "regions": [
-        "EU"
-      ],
-      "category": "價格／供需",
-      "summary": "來源新聞標題：Feralpi halts output during peak energy hours",
-      "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
-    },
-    {
-      "title": "NW European coil mills holding back offers",
-      "date": "2026-12-07",
-      "source": "EUROMETAL",
-      "url": "https://eurometal.net/nw-european-coil-mills-holding-back-offers/?utm_source=rss&utm_medium=rss&utm_campaign=nw-european-coil-mills-holding-back-offers",
-      "regions": [
-        "EU"
-      ],
-      "category": "價格／供需",
-      "summary": "來源新聞標題：NW European coil mills holding back offers",
       "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
     }
   ]
