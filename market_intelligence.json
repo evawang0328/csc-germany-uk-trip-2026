@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17 11:05",
+  "generated_at": "2026-12-18 09:58",
   "mode": "每日自動蒐集公開標題＋來源連結（不使用付費 AI）",
   "warning": "",
   "highlights": [
@@ -60,6 +60,91 @@
     }
   ],
   "items": [
+    {
+      "title": "Federacciai: AI to govern steel production",
+      "date": "2026-12-17",
+      "source": "EUROMETAL",
+      "url": "https://eurometal.net/federacciai-ai-to-govern-steel-production/?utm_source=rss&utm_medium=rss&utm_campaign=federacciai-ai-to-govern-steel-production",
+      "regions": [
+        "EU"
+      ],
+      "category": "產能鋼廠",
+      "summary": "來源新聞標題：Federacciai: AI to govern steel production",
+      "implication": "關注復產、產能利用率、交期及產量變化。"
+    },
+    {
+      "title": "Past-Covid infrastructure boom supports Italian longs, rebar: Federacciai",
+      "date": "2026-12-17",
+      "source": "EUROMETAL",
+      "url": "https://eurometal.net/past-covid-infrastructure-boom-supports-italian-longs-rebar-federacciai/?utm_source=rss&utm_medium=rss&utm_campaign=past-covid-infrastructure-boom-supports-italian-longs-rebar-federacciai",
+      "regions": [
+        "EU"
+      ],
+      "category": "下游需求",
+      "summary": "來源新聞標題：Past-Covid infrastructure boom supports Italian longs, rebar: Federacciai",
+      "implication": "留意下游客戶實際拉貨及中鋼產品規格需求。"
+    },
+    {
+      "title": "European Parliament committees propose 25% EU-made steel mandate",
+      "date": "2026-12-17",
+      "source": "EUROMETAL",
+      "url": "https://eurometal.net/european-parliament-committees-propose-25-eu-made-steel-mandate/?utm_source=rss&utm_medium=rss&utm_campaign=european-parliament-committees-propose-25-eu-made-steel-mandate",
+      "regions": [
+        "EU"
+      ],
+      "category": "價格／供需",
+      "summary": "來源新聞標題：European Parliament committees propose 25% EU-made steel mandate",
+      "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
+    },
+    {
+      "title": "European domestic hot-rolled coil market stable on slow activity; import prices increase",
+      "date": "2026-12-17",
+      "source": "EUROMETAL",
+      "url": "https://eurometal.net/european-domestic-hot-rolled-coil-market-stable-on-slow-activity-import-prices-increase/?utm_source=rss&utm_medium=rss&utm_campaign=european-domestic-hot-rolled-coil-market-stable-on-slow-activity-import-prices-increase",
+      "regions": [
+        "EU"
+      ],
+      "category": "價格／供需",
+      "summary": "來源新聞標題：European domestic hot-rolled coil market stable on slow activity; import prices increase",
+      "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
+    },
+    {
+      "title": "European domestic cold-rolled coil, hot-dipped galvanized prices rise amid tighter import activity",
+      "date": "2026-12-17",
+      "source": "EUROMETAL",
+      "url": "https://eurometal.net/european-domestic-cold-rolled-coil-hot-dipped-galvanized-prices-rise-amid-tighter-import-activity/?utm_source=rss&utm_medium=rss&utm_campaign=european-domestic-cold-rolled-coil-hot-dipped-galvanized-prices-rise-amid-tighter-import-activity",
+      "regions": [
+        "EU"
+      ],
+      "category": "價格／供需",
+      "summary": "來源新聞標題：European domestic cold-rolled coil, hot-dipped galvanized prices rise amid tighter import activity",
+      "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
+    },
+    {
+      "title": "European domestic hot-rolled coil market turns quiet ahead of Christmas holidays",
+      "date": "2026-12-17",
+      "source": "EUROMETAL",
+      "url": "https://eurometal.net/european-domestic-hot-rolled-coil-market-turns-quiet-ahead-of-christmas-holidays/?utm_source=rss&utm_medium=rss&utm_campaign=european-domestic-hot-rolled-coil-market-turns-quiet-ahead-of-christmas-holidays",
+      "regions": [
+        "EU"
+      ],
+      "category": "價格／供需",
+      "summary": "來源新聞標題：European domestic hot-rolled coil market turns quiet ahead of Christmas holidays",
+      "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
+    },
+    {
+      "title": "EU and UK seek steel trade agreement by end of 2026",
+      "date": "2026-12-17",
+      "source": "EUROMETAL",
+      "url": "https://eurometal.net/eu-and-uk-seek-steel-trade-agreement-by-end-of-2026/?utm_source=rss&utm_medium=rss&utm_campaign=eu-and-uk-seek-steel-trade-agreement-by-end-of-2026",
+      "regions": [
+        "UK",
+        "EU"
+      ],
+      "category": "價格／供需",
+      "summary": "來源新聞標題：EU and UK seek steel trade agreement by end of 2026",
+      "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
+    },
     {
       "title": "Czech car production falls in November",
       "date": "2026-12-17",
@@ -338,90 +423,6 @@
       ],
       "category": "價格／供需",
       "summary": "來源新聞標題：Annual European coil contract talks make progress",
-      "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
-    },
-    {
-      "title": "WTO examines European Union trade policy and practices",
-      "date": "2026-12-11",
-      "source": "EUROMETAL",
-      "url": "https://eurometal.net/wto-examines-european-union-trade-policy-and-practices/?utm_source=rss&utm_medium=rss&utm_campaign=wto-examines-european-union-trade-policy-and-practices",
-      "regions": [
-        "EU"
-      ],
-      "category": "政經政策",
-      "summary": "來源新聞標題：WTO examines European Union trade policy and practices",
-      "implication": "核對最新政策適用範圍與進口成本；以主管機關公告為準。"
-    },
-    {
-      "title": "European Commission proposes stronger trade defence instruments and supply chain diversification measures",
-      "date": "2026-12-11",
-      "source": "EUROMETAL",
-      "url": "https://eurometal.net/european-commission-proposes-stronger-trade-defence-instruments-and-supply-chain-diversification-measures/?utm_source=rss&utm_medium=rss&utm_campaign=european-commission-proposes-stronger-trade-defence-instruments-and-supply-chain-diversification-measures",
-      "regions": [
-        "EU"
-      ],
-      "category": "政經政策",
-      "summary": "來源新聞標題：European Commission proposes stronger trade defence instruments and supply chain diversification measures",
-      "implication": "核對最新政策適用範圍與進口成本；以主管機關公告為準。"
-    },
-    {
-      "title": "UK trade: October 2026 - Office for National Statistics",
-      "date": "2026-12-11",
-      "source": "ONS",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbV9CSkJkaUpfYnczdTVpa09hZkk5U0FmQ0xvQlllZ3lpQW05aXJ5VTBSb0dMVVc1dmpHWDFHaVVSbVIzOXBhazJGRFhKZC15YjhKRHlfdk1Wdm9meHgxcU8xcHNxdFNaTkRBNWd1WkR0TERnS09mdGpwcWRuMW00X2xoLVd5cGI1c3RVbEFpQjhDZWx4TWh5VXRVZw?oc=5",
-      "regions": [
-        "UK"
-      ],
-      "category": "價格／供需",
-      "summary": "來源新聞標題：UK trade: October 2026 - Office for National Statistics",
-      "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
-    },
-    {
-      "title": "Foreign trade - German Federal Statistical Office - Statistisches Bundesamt",
-      "date": "2026-12-09",
-      "source": "Destatis",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9hY1E2VlJmd0lJSk5fdlg0SllDZWZ1dlZDZ1VQXy1sM3ZCVzhkOE9ycUFWOFBrMkJMNTVqX2FiUWtCd1Btc0l0Mkg2cFRWZklpT3pNSGZWc1NrY2xlcjJWMmtqQkY4TXQ1dW83ZzZHYi0tMEZ3?oc=5",
-      "regions": [
-        "DE"
-      ],
-      "category": "價格／供需",
-      "summary": "來源新聞標題：Foreign trade - German Federal Statistical Office - Statistisches Bundesamt",
-      "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
-    },
-    {
-      "title": "Primetals to supply 180-tonne electric arc furnace to Nippon Steel Slovakia",
-      "date": "2026-12-09",
-      "source": "EUROMETAL",
-      "url": "https://eurometal.net/primetals-to-supply-180-tonne-electric-arc-furnace-to-nippon-steel-slovakia/?utm_source=rss&utm_medium=rss&utm_campaign=primetals-to-supply-180-tonne-electric-arc-furnace-to-nippon-steel-slovakia",
-      "regions": [
-        "EU"
-      ],
-      "category": "價格／供需",
-      "summary": "來源新聞標題：Primetals to supply 180-tonne electric arc furnace to Nippon Steel Slovakia",
-      "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
-    },
-    {
-      "title": "EBRD to invest up to EUR 24 million in Donalam’s Romanian steel plant",
-      "date": "2026-12-09",
-      "source": "EUROMETAL",
-      "url": "https://eurometal.net/ebrd-to-invest-up-to-eur-24-million-in-donalams-romanian-steel-plant/?utm_source=rss&utm_medium=rss&utm_campaign=ebrd-to-invest-up-to-eur-24-million-in-donalams-romanian-steel-plant",
-      "regions": [
-        "EU"
-      ],
-      "category": "產能鋼廠",
-      "summary": "來源新聞標題：EBRD to invest up to EUR 24 million in Donalam’s Romanian steel plant",
-      "implication": "關注復產、產能利用率、交期及產量變化。"
-    },
-    {
-      "title": "Tenaris completes acquisition of Romania’s Artrom Steel Tubes",
-      "date": "2026-12-09",
-      "source": "EUROMETAL",
-      "url": "https://eurometal.net/tenaris-completes-acquisition-of-romanias-artrom-steel-tubes/?utm_source=rss&utm_medium=rss&utm_campaign=tenaris-completes-acquisition-of-romanias-artrom-steel-tubes",
-      "regions": [
-        "EU"
-      ],
-      "category": "價格／供需",
-      "summary": "來源新聞標題：Tenaris completes acquisition of Romania’s Artrom Steel Tubes",
       "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
     }
   ]
