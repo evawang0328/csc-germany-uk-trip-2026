@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19 09:56",
+  "generated_at": "2026-12-20 09:43",
   "mode": "每日自動蒐集公開標題＋來源連結（不使用付費 AI）",
   "warning": "",
   "highlights": [
@@ -60,6 +60,18 @@
     }
   ],
   "items": [
+    {
+      "title": "EU steel demand stagnates as rising energy costs and declining production weigh on recovery - European Steel Association",
+      "date": "2026-12-19",
+      "source": "EUROFER",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNeDItZXB6WTJCTWlvQk8zMC14V2k4RVFUNmVjMlprb2hreV9VYVlHeDVKNVFEak5GYWlSdUNrSTB5OFpyajhtcWQ5d0Jnd1o0VzFucWhpUGlWVF9iakMzNkFhS0VqaHJ3S3F3Q0ZoYllXVDM4YXlQcjRjeVZBZ0JrS2JMTmNTVWtob3ZUSE94VFRBN1NmTkxvOGpNdDdxTmNwcW9ocEVudS1Bc29uZ19FOEpGZ21CaGJNdWhVa09DU3VONTJ1Q2pkdA?oc=5",
+      "regions": [
+        "EU"
+      ],
+      "category": "價格／供需",
+      "summary": "來源新聞標題：EU steel demand stagnates as rising energy costs and declining production weigh on recovery - European Steel Association",
+      "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
+    },
     {
       "title": "Marcegaglia raises prices for stainless steel tubes",
       "date": "2026-12-18",
@@ -131,6 +143,18 @@
       ],
       "category": "下游需求",
       "summary": "來源新聞標題：European Parliament approves vehicle emissions steel credit proposal",
+      "implication": "留意下游客戶實際拉貨及中鋼產品規格需求。"
+    },
+    {
+      "title": "[sts_inpr_m] Production in industry - monthly data - ec.europa.eu",
+      "date": "2026-12-17",
+      "source": "Eurostat",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOX3BfN29jQ3hGajM0bkNwY3p2Y19zdEFhdEMzU3dFQ0t3YnQ4MUNUZFg0SmxhSDMxMkQtWHVJbDV5Y2NaZDk2THZ5V3VCekJweUx4WkJqaHZPaXNRZEZvRTZBc2o0alJBclE2aHowY3lSelp0czRKTEtTdEM0NzExTWZGX3VLckRNbFlsbEVycHc4U3ItMVYtd2ZyRQ?oc=5",
+      "regions": [
+        "EU"
+      ],
+      "category": "下游需求",
+      "summary": "來源新聞標題：[sts_inpr_m] Production in industry - monthly data - ec.europa.eu",
       "implication": "留意下游客戶實際拉貨及中鋼產品規格需求。"
     },
     {
@@ -400,31 +424,6 @@
       "category": "政經政策",
       "summary": "來源新聞標題：European Commission proposes accelerating trade defence investigations under DiversifyEU package",
       "implication": "核對最新政策適用範圍與進口成本；以主管機關公告為準。"
-    },
-    {
-      "title": "German HRC prices continue to rise amid tight supply",
-      "date": "2026-12-14",
-      "source": "EUROMETAL",
-      "url": "https://eurometal.net/german-hrc-prices-continue-to-rise-amid-tight-supply/?utm_source=rss&utm_medium=rss&utm_campaign=german-hrc-prices-continue-to-rise-amid-tight-supply",
-      "regions": [
-        "DE",
-        "EU"
-      ],
-      "category": "價格／供需",
-      "summary": "來源新聞標題：German HRC prices continue to rise amid tight supply",
-      "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
-    },
-    {
-      "title": "[sts_inpr_m] Production in industry - monthly data - ec.europa.eu",
-      "date": "2026-12-11",
-      "source": "Eurostat",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOX3BfN29jQ3hGajM0bkNwY3p2Y19zdEFhdEMzU3dFQ0t3YnQ4MUNUZFg0SmxhSDMxMkQtWHVJbDV5Y2NaZDk2THZ5V3VCekJweUx4WkJqaHZPaXNRZEZvRTZBc2o0alJBclE2aHowY3lSelp0czRKTEtTdEM0NzExTWZGX3VLckRNbFlsbEVycHc4U3ItMVYtd2ZyRQ?oc=5",
-      "regions": [
-        "EU"
-      ],
-      "category": "下游需求",
-      "summary": "來源新聞標題：[sts_inpr_m] Production in industry - monthly data - ec.europa.eu",
-      "implication": "留意下游客戶實際拉貨及中鋼產品規格需求。"
     }
   ]
 }
