@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22 11:43",
+  "generated_at": "2026-12-23 11:10",
   "mode": "每日自動蒐集公開標題＋來源連結（不使用付費 AI）",
   "warning": "",
   "highlights": [
@@ -60,6 +60,79 @@
     }
   ],
   "items": [
+    {
+      "title": "EU steel demand seen up just 0.1% in 2026",
+      "date": "2026-12-23",
+      "source": "EUROMETAL",
+      "url": "https://eurometal.net/eu-steel-demand-seen-up-just-0-1-in-2026/?utm_source=rss&utm_medium=rss&utm_campaign=eu-steel-demand-seen-up-just-0-1-in-2026",
+      "regions": [
+        "EU"
+      ],
+      "category": "價格／供需",
+      "summary": "來源新聞標題：EU steel demand seen up just 0.1% in 2026",
+      "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
+    },
+    {
+      "title": "Outokumpu calls on the EU to safeguard steel scrap supply",
+      "date": "2026-12-23",
+      "source": "EUROMETAL",
+      "url": "https://eurometal.net/outokumpu-calls-on-the-eu-to-safeguard-steel-scrap-supply/?utm_source=rss&utm_medium=rss&utm_campaign=outokumpu-calls-on-the-eu-to-safeguard-steel-scrap-supply",
+      "regions": [
+        "EU"
+      ],
+      "category": "政經政策",
+      "summary": "來源新聞標題：Outokumpu calls on the EU to safeguard steel scrap supply",
+      "implication": "核對最新政策適用範圍與進口成本；以主管機關公告為準。"
+    },
+    {
+      "title": "Tata Steel UK signs new contract for pickling line at Port Talbot",
+      "date": "2026-12-23",
+      "source": "EUROMETAL",
+      "url": "https://eurometal.net/tata-steel-uk-signs-new-contract-for-pickling-line-at-port-talbot/?utm_source=rss&utm_medium=rss&utm_campaign=tata-steel-uk-signs-new-contract-for-pickling-line-at-port-talbot",
+      "regions": [
+        "UK",
+        "EU"
+      ],
+      "category": "價格／供需",
+      "summary": "來源新聞標題：Tata Steel UK signs new contract for pickling line at Port Talbot",
+      "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
+    },
+    {
+      "title": "EU maintains AD duties on HR stainless steel",
+      "date": "2026-12-23",
+      "source": "EUROMETAL",
+      "url": "https://eurometal.net/eu-maintains-ad-duties-on-hr-stainless-steel/?utm_source=rss&utm_medium=rss&utm_campaign=eu-maintains-ad-duties-on-hr-stainless-steel",
+      "regions": [
+        "EU"
+      ],
+      "category": "價格／供需",
+      "summary": "來源新聞標題：EU maintains AD duties on HR stainless steel",
+      "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
+    },
+    {
+      "title": "MCI: Ukraine steel imports accelerate in November",
+      "date": "2026-12-23",
+      "source": "EUROMETAL",
+      "url": "https://eurometal.net/mci-ukraine-steel-imports-accelerate-in-november/?utm_source=rss&utm_medium=rss&utm_campaign=mci-ukraine-steel-imports-accelerate-in-november",
+      "regions": [
+        "EU"
+      ],
+      "category": "價格／供需",
+      "summary": "來源新聞標題：MCI: Ukraine steel imports accelerate in November",
+      "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
+    },
+    {
+      "title": "November 2026 crude steel production - worldsteel.org",
+      "date": "2026-12-22",
+      "source": "worldsteel",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUDJ5OTUwUGd0SU9lcmFtSUc1UGxXWmFBSHdaenZ3Zk1zU184eEhENHZyS0tkNmxPOFVNaUdiZU9VU2Q1cXRNYkdUUExSVEI3U1pYekt1UTlmVDM4ZzRHelI0YXRKZnZ6LTMxVnlSSnJEZ3lLYl9BejZZaXhsN05rYUNDNkJIdWw1dVVlWkh2WQ?oc=5",
+      "regions": [
+        "EU"
+      ],
+      "category": "產能鋼廠",
+      "summary": "來源新聞標題：November 2026 crude steel production - worldsteel.org",
+      "implication": "關注復產、產能利用率、交期及產量變化。"
+    },
     {
       "title": "About Steel Archives - worldsteel.org",
       "date": "2026-12-21",
@@ -121,6 +194,18 @@
       "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
     },
     {
+      "title": "Producer price index for industrial products - German Federal Statistical Office - Statistisches Bundesamt",
+      "date": "2026-12-18",
+      "source": "Destatis",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYzJWWUtuTXVvd2pIUXMzYjhMd085a3BhLVRtUWY3Z1lubGxxdG5USGVoU0U1Wk92NnExbTZYSi1rQWNrVWVXdVBUQ3lKUWNwMjY1bW1Ta0d0Vk04Nk12em5GQW1FRm16cUtTQ085VWZ2T3ZGOTFEVkdkckhHMERpZ0lfWWl5c1E5QnZqRzRyX3FnOU1JWF9nX1JmcW5ubl80U3lJc2ZZdw?oc=5",
+      "regions": [
+        "DE"
+      ],
+      "category": "下游需求",
+      "summary": "來源新聞標題：Producer price index for industrial products - German Federal Statistical Office - Statistisches Bundesamt",
+      "implication": "留意下游客戶實際拉貨及中鋼產品規格需求。"
+    },
+    {
       "title": "EU and India sign FTA, tariffs of up to 22% on iron and steel to be eliminated",
       "date": "2026-12-18",
       "source": "EUROMETAL",
@@ -155,18 +240,6 @@
       ],
       "category": "下游需求",
       "summary": "來源新聞標題：European Parliament approves vehicle emissions steel credit proposal",
-      "implication": "留意下游客戶實際拉貨及中鋼產品規格需求。"
-    },
-    {
-      "title": "Producer price index for industrial products - German Federal Statistical Office - Statistisches Bundesamt",
-      "date": "2026-12-18",
-      "source": "Destatis",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYzJWWUtuTXVvd2pIUXMzYjhMd085a3BhLVRtUWY3Z1lubGxxdG5USGVoU0U1Wk92NnExbTZYSi1rQWNrVWVXdVBUQ3lKUWNwMjY1bW1Ta0d0Vk04Nk12em5GQW1FRm16cUtTQ085VWZ2T3ZGOTFEVkdkckhHMERpZ0lfWWl5c1E5QnZqRzRyX3FnOU1JWF9nX1JmcW5ubl80U3lJc2ZZdw?oc=5",
-      "regions": [
-        "DE"
-      ],
-      "category": "下游需求",
-      "summary": "來源新聞標題：Producer price index for industrial products - German Federal Statistical Office - Statistisches Bundesamt",
       "implication": "留意下游客戶實際拉貨及中鋼產品規格需求。"
     },
     {
@@ -350,79 +423,6 @@
       "category": "下游需求",
       "summary": "來源新聞標題：Spanish construction growth set to moderate after 2027",
       "implication": "留意下游客戶實際拉貨及中鋼產品規格需求。"
-    },
-    {
-      "title": "Noksel seeks land for spiral-welded steel pipe plant at Spain’s Port of Almería",
-      "date": "2026-12-16",
-      "source": "EUROMETAL",
-      "url": "https://eurometal.net/noksel-seeks-land-for-spiral-welded-steel-pipe-plant-at-spains-port-of-almeria/?utm_source=rss&utm_medium=rss&utm_campaign=noksel-seeks-land-for-spiral-welded-steel-pipe-plant-at-spains-port-of-almeria",
-      "regions": [
-        "EU"
-      ],
-      "category": "產能鋼廠",
-      "summary": "來源新聞標題：Noksel seeks land for spiral-welded steel pipe plant at Spain’s Port of Almería",
-      "implication": "關注復產、產能利用率、交期及產量變化。"
-    },
-    {
-      "title": "USP Steels, ArcelorMittal partner on high-strength steel in UK",
-      "date": "2026-12-16",
-      "source": "EUROMETAL",
-      "url": "https://eurometal.net/usp-steels-arcelormittal-partner-on-high-strength-steel-in-uk/?utm_source=rss&utm_medium=rss&utm_campaign=usp-steels-arcelormittal-partner-on-high-strength-steel-in-uk",
-      "regions": [
-        "UK",
-        "EU"
-      ],
-      "category": "產能鋼廠",
-      "summary": "來源新聞標題：USP Steels, ArcelorMittal partner on high-strength steel in UK",
-      "implication": "關注復產、產能利用率、交期及產量變化。"
-    },
-    {
-      "title": "ArcelorMittal moves ahead with delayed investment in higher-value steel at Sagunto",
-      "date": "2026-12-15",
-      "source": "EUROMETAL",
-      "url": "https://eurometal.net/arcelormittal-moves-ahead-with-delayed-investment-in-higher-value-steel-at-sagunto/?utm_source=rss&utm_medium=rss&utm_campaign=arcelormittal-moves-ahead-with-delayed-investment-in-higher-value-steel-at-sagunto",
-      "regions": [
-        "EU"
-      ],
-      "category": "產能鋼廠",
-      "summary": "來源新聞標題：ArcelorMittal moves ahead with delayed investment in higher-value steel at Sagunto",
-      "implication": "關注復產、產能利用率、交期及產量變化。"
-    },
-    {
-      "title": "Italian hot-rolled coil prices edge down; Assofermet links slow buying activity to weak downstream demand",
-      "date": "2026-12-15",
-      "source": "EUROMETAL",
-      "url": "https://eurometal.net/italian-hot-rolled-coil-prices-edge-down-assofermet-links-slow-buying-activity-to-weak-downstream-demand/?utm_source=rss&utm_medium=rss&utm_campaign=italian-hot-rolled-coil-prices-edge-down-assofermet-links-slow-buying-activity-to-weak-downstream-demand",
-      "regions": [
-        "EU"
-      ],
-      "category": "價格／供需",
-      "summary": "來源新聞標題：Italian hot-rolled coil prices edge down; Assofermet links slow buying activity to weak downstream demand",
-      "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
-    },
-    {
-      "title": "Polish long steel prices remain stable as holiday slowdown constrains demand",
-      "date": "2026-12-15",
-      "source": "EUROMETAL",
-      "url": "https://eurometal.net/polish-long-steel-prices-remain-stable-as-holiday-slowdown-constrains-demand/?utm_source=rss&utm_medium=rss&utm_campaign=polish-long-steel-prices-remain-stable-as-holiday-slowdown-constrains-demand",
-      "regions": [
-        "EU"
-      ],
-      "category": "價格／供需",
-      "summary": "來源新聞標題：Polish long steel prices remain stable as holiday slowdown constrains demand",
-      "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
-    },
-    {
-      "title": "Outokumpu to invest €140 million in higher-value ferrochrome production in Finland",
-      "date": "2026-12-15",
-      "source": "EUROMETAL",
-      "url": "https://eurometal.net/outokumpu-to-invest-e140-million-in-higher-value-ferrochrome-production-in-finland/?utm_source=rss&utm_medium=rss&utm_campaign=outokumpu-to-invest-e140-million-in-higher-value-ferrochrome-production-in-finland",
-      "regions": [
-        "EU"
-      ],
-      "category": "產能鋼廠",
-      "summary": "來源新聞標題：Outokumpu to invest €140 million in higher-value ferrochrome production in Finland",
-      "implication": "關注復產、產能利用率、交期及產量變化。"
     }
   ]
 }
