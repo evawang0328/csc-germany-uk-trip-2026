@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23 11:10",
+  "generated_at": "2026-12-24 11:03",
   "mode": "每日自動蒐集公開標題＋來源連結（不使用付費 AI）",
-  "warning": "",
+  "warning": "部分來源更新失敗：worldsteel (HTTPError)",
   "highlights": [
     {
       "region": "EU",
@@ -60,6 +60,54 @@
     }
   ],
   "items": [
+    {
+      "title": "European hot-rolled coil market stable as trading activity fades before the holidays",
+      "date": "2026-12-23",
+      "source": "EUROMETAL",
+      "url": "https://eurometal.net/european-hot-rolled-coil-market-stable-as-trading-activity-fades-before-the-holidays/?utm_source=rss&utm_medium=rss&utm_campaign=european-hot-rolled-coil-market-stable-as-trading-activity-fades-before-the-holidays",
+      "regions": [
+        "EU"
+      ],
+      "category": "價格／供需",
+      "summary": "來源新聞標題：European hot-rolled coil market stable as trading activity fades before the holidays",
+      "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
+    },
+    {
+      "title": "Polish long steel prices mostly stable amid weak demand, holiday slowdown",
+      "date": "2026-12-23",
+      "source": "EUROMETAL",
+      "url": "https://eurometal.net/polish-long-steel-prices-mostly-stable-amid-weak-demand-holiday-slowdown/?utm_source=rss&utm_medium=rss&utm_campaign=polish-long-steel-prices-mostly-stable-amid-weak-demand-holiday-slowdown",
+      "regions": [
+        "EU"
+      ],
+      "category": "價格／供需",
+      "summary": "來源新聞標題：Polish long steel prices mostly stable amid weak demand, holiday slowdown",
+      "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
+    },
+    {
+      "title": "EU tightens shared steel quota access for partners",
+      "date": "2026-12-23",
+      "source": "EUROMETAL",
+      "url": "https://eurometal.net/eu-tightens-shared-steel-quota-access-for-partners/?utm_source=rss&utm_medium=rss&utm_campaign=eu-tightens-shared-steel-quota-access-for-partners",
+      "regions": [
+        "EU"
+      ],
+      "category": "政經政策",
+      "summary": "來源新聞標題：EU tightens shared steel quota access for partners",
+      "implication": "核對最新政策適用範圍與進口成本；以主管機關公告為準。"
+    },
+    {
+      "title": "Eurofer foresees 2027 demand acceleration, Q3 imports plunge",
+      "date": "2026-12-23",
+      "source": "EUROMETAL",
+      "url": "https://eurometal.net/eurofer-foresees-2027-demand-acceleration-q3-imports-plunge/?utm_source=rss&utm_medium=rss&utm_campaign=eurofer-foresees-2027-demand-acceleration-q3-imports-plunge",
+      "regions": [
+        "EU"
+      ],
+      "category": "價格／供需",
+      "summary": "來源新聞標題：Eurofer foresees 2027 demand acceleration, Q3 imports plunge",
+      "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
+    },
     {
       "title": "EU steel demand seen up just 0.1% in 2026",
       "date": "2026-12-23",
@@ -158,6 +206,18 @@
       "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
     },
     {
+      "title": "Producer price index for industrial products - German Federal Statistical Office - Statistisches Bundesamt",
+      "date": "2026-12-18",
+      "source": "Destatis",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYzJWWUtuTXVvd2pIUXMzYjhMd085a3BhLVRtUWY3Z1lubGxxdG5USGVoU0U1Wk92NnExbTZYSi1rQWNrVWVXdVBUQ3lKUWNwMjY1bW1Ta0d0Vk04Nk12em5GQW1FRm16cUtTQ085VWZ2T3ZGOTFEVkdkckhHMERpZ0lfWWl5c1E5QnZqRzRyX3FnOU1JWF9nX1JmcW5ubl80U3lJc2ZZdw?oc=5",
+      "regions": [
+        "DE"
+      ],
+      "category": "下游需求",
+      "summary": "來源新聞標題：Producer price index for industrial products - German Federal Statistical Office - Statistisches Bundesamt",
+      "implication": "留意下游客戶實際拉貨及中鋼產品規格需求。"
+    },
+    {
       "title": "Marcegaglia raises prices for stainless steel tubes",
       "date": "2026-12-18",
       "source": "EUROMETAL",
@@ -192,18 +252,6 @@
       "category": "價格／供需",
       "summary": "來源新聞標題：European long steel prices largely stable amid weak demand, early production cuts",
       "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
-    },
-    {
-      "title": "Producer price index for industrial products - German Federal Statistical Office - Statistisches Bundesamt",
-      "date": "2026-12-18",
-      "source": "Destatis",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYzJWWUtuTXVvd2pIUXMzYjhMd085a3BhLVRtUWY3Z1lubGxxdG5USGVoU0U1Wk92NnExbTZYSi1rQWNrVWVXdVBUQ3lKUWNwMjY1bW1Ta0d0Vk04Nk12em5GQW1FRm16cUtTQ085VWZ2T3ZGOTFEVkdkckhHMERpZ0lfWWl5c1E5QnZqRzRyX3FnOU1JWF9nX1JmcW5ubl80U3lJc2ZZdw?oc=5",
-      "regions": [
-        "DE"
-      ],
-      "category": "下游需求",
-      "summary": "來源新聞標題：Producer price index for industrial products - German Federal Statistical Office - Statistisches Bundesamt",
-      "implication": "留意下游客戶實際拉貨及中鋼產品規格需求。"
     },
     {
       "title": "EU and India sign FTA, tariffs of up to 22% on iron and steel to be eliminated",
@@ -374,55 +422,6 @@
       "category": "價格／供需",
       "summary": "來源新聞標題：Czechia’s steel exports reached 2.67 million tonnes in the first nine months",
       "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
-    },
-    {
-      "title": "EU ETS draft proposes additional free allowances for steel exports",
-      "date": "2026-12-16",
-      "source": "EUROMETAL",
-      "url": "https://eurometal.net/eu-ets-draft-proposes-additional-free-allowances-for-steel-exports/?utm_source=rss&utm_medium=rss&utm_campaign=eu-ets-draft-proposes-additional-free-allowances-for-steel-exports",
-      "regions": [
-        "EU"
-      ],
-      "category": "價格／供需",
-      "summary": "來源新聞標題：EU ETS draft proposes additional free allowances for steel exports",
-      "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
-    },
-    {
-      "title": "Electric arc furnaces account for 100% of Italy’s steel production as Taranto halts operations",
-      "date": "2026-12-16",
-      "source": "EUROMETAL",
-      "url": "https://eurometal.net/electric-arc-furnaces-account-for-100-of-italys-steel-production-as-taranto-halts-operations/?utm_source=rss&utm_medium=rss&utm_campaign=electric-arc-furnaces-account-for-100-of-italys-steel-production-as-taranto-halts-operations",
-      "regions": [
-        "UK",
-        "EU"
-      ],
-      "category": "產能鋼廠",
-      "summary": "來源新聞標題：Electric arc furnaces account for 100% of Italy’s steel production as Taranto halts operations",
-      "implication": "關注復產、產能利用率、交期及產量變化。"
-    },
-    {
-      "title": "European Parliament committees back Made in EU steel requirements, Turkey faces conditional access",
-      "date": "2026-12-16",
-      "source": "EUROMETAL",
-      "url": "https://eurometal.net/european-parliament-committees-back-made-in-eu-steel-requirements-turkey-faces-conditional-access/?utm_source=rss&utm_medium=rss&utm_campaign=european-parliament-committees-back-made-in-eu-steel-requirements-turkey-faces-conditional-access",
-      "regions": [
-        "EU"
-      ],
-      "category": "價格／供需",
-      "summary": "來源新聞標題：European Parliament committees back Made in EU steel requirements, Turkey faces conditional access",
-      "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
-    },
-    {
-      "title": "Spanish construction growth set to moderate after 2027",
-      "date": "2026-12-16",
-      "source": "EUROMETAL",
-      "url": "https://eurometal.net/spanish-construction-growth-set-to-moderate-after-2027/?utm_source=rss&utm_medium=rss&utm_campaign=spanish-construction-growth-set-to-moderate-after-2027",
-      "regions": [
-        "EU"
-      ],
-      "category": "下游需求",
-      "summary": "來源新聞標題：Spanish construction growth set to moderate after 2027",
-      "implication": "留意下游客戶實際拉貨及中鋼產品規格需求。"
     }
   ]
 }
