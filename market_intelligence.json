@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25 10:55",
+  "generated_at": "2026-12-30 11:18",
   "mode": "每日自動蒐集公開標題＋來源連結（不使用付費 AI）",
   "warning": "",
   "highlights": [
@@ -60,6 +60,106 @@
     }
   ],
   "items": [
+    {
+      "title": "The EU updates CBAM default emission values for Egyptian-origin steel products",
+      "date": "2026-12-30",
+      "source": "EUROMETAL",
+      "url": "https://eurometal.net/the-eu-updates-cbam-default-emission-values-for-egyptian-origin-steel-products/?utm_source=rss&utm_medium=rss&utm_campaign=the-eu-updates-cbam-default-emission-values-for-egyptian-origin-steel-products",
+      "regions": [
+        "EU"
+      ],
+      "category": "政經政策",
+      "summary": "來源新聞標題：The EU updates CBAM default emission values for Egyptian-origin steel products",
+      "implication": "核對最新政策適用範圍與進口成本；以主管機關公告為準。"
+    },
+    {
+      "title": "EU steel trade deficit narrows as imports fall",
+      "date": "2026-12-29",
+      "source": "EUROMETAL",
+      "url": "https://eurometal.net/eu-steel-trade-deficit-narrows-as-imports-fall/?utm_source=rss&utm_medium=rss&utm_campaign=eu-steel-trade-deficit-narrows-as-imports-fall",
+      "regions": [
+        "EU"
+      ],
+      "category": "價格／供需",
+      "summary": "來源新聞標題：EU steel trade deficit narrows as imports fall",
+      "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
+    },
+    {
+      "title": "Tosyalı Algérie begins exporting galvanised steel sheets to the EU",
+      "date": "2026-12-29",
+      "source": "EUROMETAL",
+      "url": "https://eurometal.net/tosyali-algerie-begins-exporting-galvanised-steel-sheets-to-the-eu/?utm_source=rss&utm_medium=rss&utm_campaign=tosyali-algerie-begins-exporting-galvanised-steel-sheets-to-the-eu",
+      "regions": [
+        "EU"
+      ],
+      "category": "價格／供需",
+      "summary": "來源新聞標題：Tosyalı Algérie begins exporting galvanised steel sheets to the EU",
+      "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
+    },
+    {
+      "title": "Tata Steel UK awards Port Talbot steelwork contract",
+      "date": "2026-12-29",
+      "source": "EUROMETAL",
+      "url": "https://eurometal.net/tata-steel-uk-awards-port-talbot-steelwork-contract/?utm_source=rss&utm_medium=rss&utm_campaign=tata-steel-uk-awards-port-talbot-steelwork-contract",
+      "regions": [
+        "UK",
+        "EU"
+      ],
+      "category": "價格／供需",
+      "summary": "來源新聞標題：Tata Steel UK awards Port Talbot steelwork contract",
+      "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
+    },
+    {
+      "title": "German steel industry welcomes extension of grid fee reduction until 2031",
+      "date": "2026-12-29",
+      "source": "EUROMETAL",
+      "url": "https://eurometal.net/german-steel-industry-welcomes-extension-of-grid-fee-reduction-until-2031/?utm_source=rss&utm_medium=rss&utm_campaign=german-steel-industry-welcomes-extension-of-grid-fee-reduction-until-2031",
+      "regions": [
+        "DE",
+        "EU"
+      ],
+      "category": "下游需求",
+      "summary": "來源新聞標題：German steel industry welcomes extension of grid fee reduction until 2031",
+      "implication": "留意下游客戶實際拉貨及中鋼產品規格需求。"
+    },
+    {
+      "title": "UK Steel calls for procurement reforms to support domestic steelmakers’ lower-carbon transition",
+      "date": "2026-12-29",
+      "source": "EUROMETAL",
+      "url": "https://eurometal.net/uk-steel-calls-for-procurement-reforms-to-support-domestic-steelmakers-lower-carbon-transition/?utm_source=rss&utm_medium=rss&utm_campaign=uk-steel-calls-for-procurement-reforms-to-support-domestic-steelmakers-lower-carbon-transition",
+      "regions": [
+        "UK",
+        "EU"
+      ],
+      "category": "產能鋼廠",
+      "summary": "來源新聞標題：UK Steel calls for procurement reforms to support domestic steelmakers’ lower-carbon transition",
+      "implication": "關注復產、產能利用率、交期及產量變化。"
+    },
+    {
+      "title": "German steelmakers welcome power network tariff reform",
+      "date": "2026-12-29",
+      "source": "EUROMETAL",
+      "url": "https://eurometal.net/german-steelmakers-welcome-power-network-tariff-reform/?utm_source=rss&utm_medium=rss&utm_campaign=german-steelmakers-welcome-power-network-tariff-reform",
+      "regions": [
+        "DE",
+        "EU"
+      ],
+      "category": "政經政策",
+      "summary": "來源新聞標題：German steelmakers welcome power network tariff reform",
+      "implication": "核對最新政策適用範圍與進口成本；以主管機關公告為準。"
+    },
+    {
+      "title": "Economic Report Cover Page 2026 [Recovered] - European Steel Association",
+      "date": "2026-12-29",
+      "source": "EUROFER",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPRFJmVWI0eXFmTm9VWjFDYWdoZ3ByZ05SUmF1UFI1MktJY2xuVHBOeDlNMnNwY200a0NJeS16aE9SUEhlOEdYeXJHQ0xlV2pGaW1ram5lbkpCNC1rSWx3c2pBbi1HaTJ3OTF0WkQyTVdRYlR4U3VyY3dVMjRNM2FuX3RQTnhoZVNXbFNvbjlQYzJRSHZONUpiV0RDeFd6ZXZJREhqeWdqVFd5QmkwMzVNUjlLb0JQTVdEZVdRSkdFdGRKOTlRbmpvUzdHVXhlMEh2bDJ2czNCQmhCQlVIenVPSktYT0N0aFNWa2xQdjNVbzBJTy15OG11Y2V5Tko?oc=5",
+      "regions": [
+        "EU"
+      ],
+      "category": "價格／供需",
+      "summary": "來源新聞標題：Economic Report Cover Page 2026 [Recovered] - European Steel Association",
+      "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
+    },
     {
       "title": "Steel Trading: EU has double standards in correcting CBAM",
       "date": "2026-12-25",
@@ -325,103 +425,6 @@
       "category": "產能鋼廠",
       "summary": "來源新聞標題：Federacciai: AI to govern steel production",
       "implication": "關注復產、產能利用率、交期及產量變化。"
-    },
-    {
-      "title": "Past-Covid infrastructure boom supports Italian longs, rebar: Federacciai",
-      "date": "2026-12-17",
-      "source": "EUROMETAL",
-      "url": "https://eurometal.net/past-covid-infrastructure-boom-supports-italian-longs-rebar-federacciai/?utm_source=rss&utm_medium=rss&utm_campaign=past-covid-infrastructure-boom-supports-italian-longs-rebar-federacciai",
-      "regions": [
-        "EU"
-      ],
-      "category": "下游需求",
-      "summary": "來源新聞標題：Past-Covid infrastructure boom supports Italian longs, rebar: Federacciai",
-      "implication": "留意下游客戶實際拉貨及中鋼產品規格需求。"
-    },
-    {
-      "title": "European Parliament committees propose 25% EU-made steel mandate",
-      "date": "2026-12-17",
-      "source": "EUROMETAL",
-      "url": "https://eurometal.net/european-parliament-committees-propose-25-eu-made-steel-mandate/?utm_source=rss&utm_medium=rss&utm_campaign=european-parliament-committees-propose-25-eu-made-steel-mandate",
-      "regions": [
-        "EU"
-      ],
-      "category": "價格／供需",
-      "summary": "來源新聞標題：European Parliament committees propose 25% EU-made steel mandate",
-      "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
-    },
-    {
-      "title": "European domestic hot-rolled coil market stable on slow activity; import prices increase",
-      "date": "2026-12-17",
-      "source": "EUROMETAL",
-      "url": "https://eurometal.net/european-domestic-hot-rolled-coil-market-stable-on-slow-activity-import-prices-increase/?utm_source=rss&utm_medium=rss&utm_campaign=european-domestic-hot-rolled-coil-market-stable-on-slow-activity-import-prices-increase",
-      "regions": [
-        "EU"
-      ],
-      "category": "價格／供需",
-      "summary": "來源新聞標題：European domestic hot-rolled coil market stable on slow activity; import prices increase",
-      "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
-    },
-    {
-      "title": "European domestic cold-rolled coil, hot-dipped galvanized prices rise amid tighter import activity",
-      "date": "2026-12-17",
-      "source": "EUROMETAL",
-      "url": "https://eurometal.net/european-domestic-cold-rolled-coil-hot-dipped-galvanized-prices-rise-amid-tighter-import-activity/?utm_source=rss&utm_medium=rss&utm_campaign=european-domestic-cold-rolled-coil-hot-dipped-galvanized-prices-rise-amid-tighter-import-activity",
-      "regions": [
-        "EU"
-      ],
-      "category": "價格／供需",
-      "summary": "來源新聞標題：European domestic cold-rolled coil, hot-dipped galvanized prices rise amid tighter import activity",
-      "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
-    },
-    {
-      "title": "European domestic hot-rolled coil market turns quiet ahead of Christmas holidays",
-      "date": "2026-12-17",
-      "source": "EUROMETAL",
-      "url": "https://eurometal.net/european-domestic-hot-rolled-coil-market-turns-quiet-ahead-of-christmas-holidays/?utm_source=rss&utm_medium=rss&utm_campaign=european-domestic-hot-rolled-coil-market-turns-quiet-ahead-of-christmas-holidays",
-      "regions": [
-        "EU"
-      ],
-      "category": "價格／供需",
-      "summary": "來源新聞標題：European domestic hot-rolled coil market turns quiet ahead of Christmas holidays",
-      "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
-    },
-    {
-      "title": "EU and UK seek steel trade agreement by end of 2026",
-      "date": "2026-12-17",
-      "source": "EUROMETAL",
-      "url": "https://eurometal.net/eu-and-uk-seek-steel-trade-agreement-by-end-of-2026/?utm_source=rss&utm_medium=rss&utm_campaign=eu-and-uk-seek-steel-trade-agreement-by-end-of-2026",
-      "regions": [
-        "UK",
-        "EU"
-      ],
-      "category": "價格／供需",
-      "summary": "來源新聞標題：EU and UK seek steel trade agreement by end of 2026",
-      "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
-    },
-    {
-      "title": "Czech car production falls in November",
-      "date": "2026-12-17",
-      "source": "EUROMETAL",
-      "url": "https://eurometal.net/czech-car-production-falls-in-november/?utm_source=rss&utm_medium=rss&utm_campaign=czech-car-production-falls-in-november",
-      "regions": [
-        "EU"
-      ],
-      "category": "產能鋼廠",
-      "summary": "來源新聞標題：Czech car production falls in November",
-      "implication": "關注復產、產能利用率、交期及產量變化。"
-    },
-    {
-      "title": "WV Stahl calls on the EU to secure steel scrap supplies",
-      "date": "2026-12-16",
-      "source": "EUROMETAL",
-      "url": "https://eurometal.net/wv-stahl-calls-on-the-eu-to-secure-steel-scrap-supplies/?utm_source=rss&utm_medium=rss&utm_campaign=wv-stahl-calls-on-the-eu-to-secure-steel-scrap-supplies",
-      "regions": [
-        "EU"
-      ],
-      "category": "價格／供需",
-      "summary": "來源新聞標題：WV Stahl calls on the EU to secure steel scrap supplies",
-      "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
     }
   ]
 }
