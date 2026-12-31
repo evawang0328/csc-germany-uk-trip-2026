@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30 11:18",
+  "generated_at": "2026-12-31 11:29",
   "mode": "每日自動蒐集公開標題＋來源連結（不使用付費 AI）",
   "warning": "",
   "highlights": [
@@ -60,6 +60,18 @@
     }
   ],
   "items": [
+    {
+      "title": "Voestalpine secures power for first greentec steel stage",
+      "date": "2026-12-30",
+      "source": "EUROMETAL",
+      "url": "https://eurometal.net/voestalpine-secures-power-for-first-greentec-steel-stage/?utm_source=rss&utm_medium=rss&utm_campaign=voestalpine-secures-power-for-first-greentec-steel-stage",
+      "regions": [
+        "EU"
+      ],
+      "category": "價格／供需",
+      "summary": "來源新聞標題：Voestalpine secures power for first greentec steel stage",
+      "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
+    },
     {
       "title": "The EU updates CBAM default emission values for Egyptian-origin steel products",
       "date": "2026-12-30",
@@ -136,6 +148,18 @@
       "implication": "關注復產、產能利用率、交期及產量變化。"
     },
     {
+      "title": "Economic Report Cover Page 2026 [Recovered] - European Steel Association",
+      "date": "2026-12-29",
+      "source": "EUROFER",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPRFJmVWI0eXFmTm9VWjFDYWdoZ3ByZ05SUmF1UFI1MktJY2xuVHBOeDlNMnNwY200a0NJeS16aE9SUEhlOEdYeXJHQ0xlV2pGaW1ram5lbkpCNC1rSWx3c2pBbi1HaTJ3OTF0WkQyTVdRYlR4U3VyY3dVMjRNM2FuX3RQTnhoZVNXbFNvbjlQYzJRSHZONUpiV0RDeFd6ZXZJREhqeWdqVFd5QmkwMzVNUjlLb0JQTVdEZVdRSkdFdGRKOTlRbmpvUzdHVXhlMEh2bDJ2czNCQmhCQlVIenVPSktYT0N0aFNWa2xQdjNVbzBJTy15OG11Y2V5Tko?oc=5",
+      "regions": [
+        "EU"
+      ],
+      "category": "價格／供需",
+      "summary": "來源新聞標題：Economic Report Cover Page 2026 [Recovered] - European Steel Association",
+      "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
+    },
+    {
       "title": "German steelmakers welcome power network tariff reform",
       "date": "2026-12-29",
       "source": "EUROMETAL",
@@ -147,18 +171,6 @@
       "category": "政經政策",
       "summary": "來源新聞標題：German steelmakers welcome power network tariff reform",
       "implication": "核對最新政策適用範圍與進口成本；以主管機關公告為準。"
-    },
-    {
-      "title": "Economic Report Cover Page 2026 [Recovered] - European Steel Association",
-      "date": "2026-12-29",
-      "source": "EUROFER",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPRFJmVWI0eXFmTm9VWjFDYWdoZ3ByZ05SUmF1UFI1MktJY2xuVHBOeDlNMnNwY200a0NJeS16aE9SUEhlOEdYeXJHQ0xlV2pGaW1ram5lbkpCNC1rSWx3c2pBbi1HaTJ3OTF0WkQyTVdRYlR4U3VyY3dVMjRNM2FuX3RQTnhoZVNXbFNvbjlQYzJRSHZONUpiV0RDeFd6ZXZJREhqeWdqVFd5QmkwMzVNUjlLb0JQTVdEZVdRSkdFdGRKOTlRbmpvUzdHVXhlMEh2bDJ2czNCQmhCQlVIenVPSktYT0N0aFNWa2xQdjNVbzBJTy15OG11Y2V5Tko?oc=5",
-      "regions": [
-        "EU"
-      ],
-      "category": "價格／供需",
-      "summary": "來源新聞標題：Economic Report Cover Page 2026 [Recovered] - European Steel Association",
-      "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
     },
     {
       "title": "Steel Trading: EU has double standards in correcting CBAM",
@@ -413,18 +425,6 @@
       "category": "下游需求",
       "summary": "來源新聞標題：[sts_inpr_m] Production in industry - monthly data - ec.europa.eu",
       "implication": "留意下游客戶實際拉貨及中鋼產品規格需求。"
-    },
-    {
-      "title": "Federacciai: AI to govern steel production",
-      "date": "2026-12-17",
-      "source": "EUROMETAL",
-      "url": "https://eurometal.net/federacciai-ai-to-govern-steel-production/?utm_source=rss&utm_medium=rss&utm_campaign=federacciai-ai-to-govern-steel-production",
-      "regions": [
-        "EU"
-      ],
-      "category": "產能鋼廠",
-      "summary": "來源新聞標題：Federacciai: AI to govern steel production",
-      "implication": "關注復產、產能利用率、交期及產量變化。"
     }
   ]
 }
