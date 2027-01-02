@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01 11:36",
+  "generated_at": "2027-01-02 11:11",
   "mode": "每日自動蒐集公開標題＋來源連結（不使用付費 AI）",
-  "warning": "",
+  "warning": "部分來源更新失敗：ArcelorMittal (HTTPError)",
   "highlights": [
     {
       "region": "EU",
@@ -145,6 +145,18 @@
       "implication": "核對最新政策適用範圍與進口成本；以主管機關公告為準。"
     },
     {
+      "title": "Economic Report Cover Page 2026 [Recovered] - European Steel Association",
+      "date": "2026-12-29",
+      "source": "EUROFER",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPRFJmVWI0eXFmTm9VWjFDYWdoZ3ByZ05SUmF1UFI1MktJY2xuVHBOeDlNMnNwY200a0NJeS16aE9SUEhlOEdYeXJHQ0xlV2pGaW1ram5lbkpCNC1rSWx3c2pBbi1HaTJ3OTF0WkQyTVdRYlR4U3VyY3dVMjRNM2FuX3RQTnhoZVNXbFNvbjlQYzJRSHZONUpiV0RDeFd6ZXZJREhqeWdqVFd5QmkwMzVNUjlLb0JQTVdEZVdRSkdFdGRKOTlRbmpvUzdHVXhlMEh2bDJ2czNCQmhCQlVIenVPSktYT0N0aFNWa2xQdjNVbzBJTy15OG11Y2V5Tko?oc=5",
+      "regions": [
+        "EU"
+      ],
+      "category": "價格／供需",
+      "summary": "來源新聞標題：Economic Report Cover Page 2026 [Recovered] - European Steel Association",
+      "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
+    },
+    {
       "title": "EU steel trade deficit narrows as imports fall",
       "date": "2026-12-29",
       "source": "EUROMETAL",
@@ -206,18 +218,6 @@
       "category": "產能鋼廠",
       "summary": "來源新聞標題：UK Steel calls for procurement reforms to support domestic steelmakers’ lower-carbon transition",
       "implication": "關注復產、產能利用率、交期及產量變化。"
-    },
-    {
-      "title": "Economic Report Cover Page 2026 [Recovered] - European Steel Association",
-      "date": "2026-12-29",
-      "source": "EUROFER",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPRFJmVWI0eXFmTm9VWjFDYWdoZ3ByZ05SUmF1UFI1MktJY2xuVHBOeDlNMnNwY200a0NJeS16aE9SUEhlOEdYeXJHQ0xlV2pGaW1ram5lbkpCNC1rSWx3c2pBbi1HaTJ3OTF0WkQyTVdRYlR4U3VyY3dVMjRNM2FuX3RQTnhoZVNXbFNvbjlQYzJRSHZONUpiV0RDeFd6ZXZJREhqeWdqVFd5QmkwMzVNUjlLb0JQTVdEZVdRSkdFdGRKOTlRbmpvUzdHVXhlMEh2bDJ2czNCQmhCQlVIenVPSktYT0N0aFNWa2xQdjNVbzBJTy15OG11Y2V5Tko?oc=5",
-      "regions": [
-        "EU"
-      ],
-      "category": "價格／供需",
-      "summary": "來源新聞標題：Economic Report Cover Page 2026 [Recovered] - European Steel Association",
-      "implication": "關注報價、實際成交、服務中心庫存及客戶補庫時間。"
     },
     {
       "title": "German steelmakers welcome power network tariff reform",
